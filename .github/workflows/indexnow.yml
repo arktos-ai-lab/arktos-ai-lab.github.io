@@ -1,0 +1,25 @@
+name: IndexNow
+# After a push that changes sitemap.xml: wait until the new sitemap is live, then send the new or changed URLs
+# to IndexNow (Bing, Yandex, Naver, Seznam, Yep). Never fails; see .github/indexnow_ci.py.
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Old sitemap from the previous commit
+        run: |
+          mkdir -p /tmp/old
+          git show "${{ github.event.before }}:sitemap.xml" > /tmp/old/sitemap.xml 2>/dev/null || git show HEAD~1:sitemap.xml > /tmp/old/sitemap.xml || rm -f /tmp/old/sitemap.xml
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -I .github/indexnow_ci.py --old /tmp/old --new . --host arktosailab.com --key 3747c0fe4d1f45f89cf1c14efcb3433e --wait-live
