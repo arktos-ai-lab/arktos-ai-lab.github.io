@@ -1,0 +1,2072 @@
+[
+ {
+  "id": "afritatoeba",
+  "name": "AfriTatoeba",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 2.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 12545171,
+  "lang_count": 8198,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://tatoeba.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [],
+  "lang_search": ""
+ },
+ {
+  "id": "nllb",
+  "name": "NLLB",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY-SA 4.0 (collection)",
+  "tier": "t3",
+  "basis": "audited",
+  "records": 10902949,
+  "lang_count": 23,
+  "langs": [
+   "bam",
+   "ful",
+   "hau",
+   "kin",
+   "lin",
+   "lug",
+   "mlg",
+   "nso",
+   "nya",
+   "orm"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/facebookresearch/flores",
+  "note": "Seed and mined partitions have different licenses; they cannot be combined without care. The mined partition is T4a.",
+  "warning": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "MT parallel",
+  "lang_text": "200+ (mined)",
+  "licence_audit": "CC-BY-SA 4.0 (seed) / CC-BY-NC 4.0 (mined)",
+  "lang_names": [
+   "Bambara",
+   "Fula",
+   "Hausa",
+   "Kinyarwanda",
+   "Lingala",
+   "Luganda",
+   "Malagasy",
+   "Northern Sotho",
+   "Chichewa",
+   "Oromo"
+  ],
+  "lang_search": "bam ful hau kin lin lug mlg nso nya orm Bambara Fula Hausa Kinyarwanda Lingala Luganda Malagasy Northern Sotho Chichewa Oromo bamanankan fulfulde pulaar fulani  ikinyarwanda   malgache sepedi chewa nyanja afaan oromoo 200+ (mined)"
+ },
+ {
+  "id": "wiktionary",
+  "name": "Wiktionary",
+  "modality": [
+   "lexical"
+  ],
+  "licence": "CC BY-SA 3.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 5642510,
+  "lang_count": 9,
+  "langs": [
+   "afr",
+   "amh",
+   "hau",
+   "ibo",
+   "kin",
+   "lin",
+   "mlg",
+   "som",
+   "swa"
+  ],
+  "lang_complete": true,
+  "source_url": "https://wiktionary.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Hausa",
+   "Igbo",
+   "Kinyarwanda",
+   "Lingala",
+   "Malagasy",
+   "Somali",
+   "Swahili"
+  ],
+  "lang_search": "afr amh hau ibo kin lin mlg som swa Afrikaans Amharic Hausa Igbo Kinyarwanda Lingala Malagasy Somali Swahili  amarinya  ibo ikinyarwanda  malgache  kiswahili"
+ },
+ {
+  "id": "afritatoeba_pivot",
+  "name": "AfriTatoeba pivot pairs",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 2.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 3688970,
+  "lang_count": 10444,
+  "langs": [
+   "afr",
+   "amh",
+   "bam",
+   "ber",
+   "ewe",
+   "hau",
+   "ibo",
+   "kab",
+   "kin",
+   "lin"
+  ],
+  "lang_complete": false,
+  "source_url": "https://tatoeba.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Bambara",
+   "Berber",
+   "Ewe",
+   "Hausa",
+   "Igbo",
+   "Kabyle",
+   "Kinyarwanda",
+   "Lingala"
+  ],
+  "lang_search": "afr amh bam ber ewe hau ibo kab kin lin Afrikaans Amharic Bambara Berber Ewe Hausa Igbo Kabyle Kinyarwanda Lingala  amarinya bamanankan    ibo  ikinyarwanda"
+ },
+ {
+  "id": "sadilar",
+  "name": "SADiLaR Autshumato",
+  "modality": [
+   "parallel",
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 2993125,
+  "lang_count": 10,
+  "langs": [
+   "afr",
+   "nbl",
+   "nso",
+   "sot",
+   "ssw",
+   "tsn",
+   "tso",
+   "ven",
+   "xho",
+   "zul"
+  ],
+  "lang_complete": true,
+  "source_url": "https://repo.sadilar.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "South Ndebele",
+   "Northern Sotho",
+   "Southern Sotho",
+   "Swazi",
+   "Tswana",
+   "Tsonga",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "lang_search": "afr nbl nso sot ssw tsn tso ven xho zul Afrikaans South Ndebele Northern Sotho Southern Sotho Swazi Tswana Tsonga Venda Xhosa Zulu   sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu"
+ },
+ {
+  "id": "commonvoice_text",
+  "name": "Common Voice (sentences)",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC0-1.0",
+  "tier": "t1",
+  "basis": "audited",
+  "records": 1983479,
+  "lang_count": 15,
+  "langs": [
+   "afr",
+   "dyu",
+   "hau",
+   "ibo",
+   "kab",
+   "kin",
+   "lug",
+   "nso",
+   "swa"
+  ],
+  "lang_complete": false,
+  "source_url": "https://commonvoice.mozilla.org",
+  "note": "Public-domain dedication with community consent. One of the cleanest sources for African-language ASR.",
+  "warning": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "Speech",
+  "lang_text": "100+ (incl. Kinyarwanda, Luganda, Hausa)",
+  "licence_audit": "CC0",
+  "lang_names": [
+   "Afrikaans",
+   "Dyula",
+   "Hausa",
+   "Igbo",
+   "Kabyle",
+   "Kinyarwanda",
+   "Luganda",
+   "Northern Sotho",
+   "Swahili"
+  ],
+  "lang_search": "afr dyu hau ibo kab kin lug nso swa Afrikaans Dyula Hausa Igbo Kabyle Kinyarwanda Luganda Northern Sotho Swahili    ibo  ikinyarwanda  sepedi kiswahili 100+ (incl. Kinyarwanda, Luganda, Hausa)"
+ },
+ {
+  "id": "autshumato_mono",
+  "name": "SADiLaR Autshumato Monolingual",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 1587113,
+  "lang_count": 9,
+  "langs": [
+   "nbl",
+   "nso",
+   "sot",
+   "ssw",
+   "tsn",
+   "tso",
+   "ven",
+   "xho",
+   "zul"
+  ],
+  "lang_complete": true,
+  "source_url": "https://repo.sadilar.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "South Ndebele",
+   "Northern Sotho",
+   "Southern Sotho",
+   "Swazi",
+   "Tswana",
+   "Tsonga",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "lang_search": "nbl nso sot ssw tsn tso ven xho zul South Ndebele Northern Sotho Southern Sotho Swazi Tswana Tsonga Venda Xhosa Zulu  sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu"
+ },
+ {
+  "id": "hf_parallel",
+  "name": "HF Parallel",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "mixed (collection)",
+  "tier": "tu",
+  "basis": "declared",
+  "records": 1026112,
+  "lang_count": 7,
+  "langs": [
+   "dje",
+   "ktu",
+   "kwy",
+   "lua",
+   "mos"
+  ],
+  "lang_complete": false,
+  "source_url": "",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Zarma",
+   "Kituba",
+   "Kikongo",
+   "Tshiluba",
+   "Mooré"
+  ],
+  "lang_search": "dje ktu kwy lua mos Zarma Kituba Kikongo Tshiluba Mooré"
+ },
+ {
+  "id": "afrivoices",
+  "name": "AfriVoices",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 969607,
+  "lang_count": 14,
+  "langs": [
+   "fuf",
+   "lin",
+   "mlg",
+   "sna",
+   "som",
+   "wol",
+   "afr"
+  ],
+  "lang_complete": false,
+  "source_url": "https://huggingface.co/datasets/DigitalUmuganda/AfriVoice",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Fula",
+   "Lingala",
+   "Malagasy",
+   "Shona",
+   "Somali",
+   "Wolof",
+   "Afrikaans"
+  ],
+  "lang_search": "fuf lin mlg sna som wol afr Fula Lingala Malagasy Shona Somali Wolof Afrikaans fulfulde pulaar fulani  malgache chishona"
+ },
+ {
+  "id": "gnome",
+  "name": "GNOME i18n",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY-SA 3.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 889039,
+  "lang_count": 17,
+  "langs": [
+   "afr",
+   "amh",
+   "bem",
+   "hau",
+   "ibo",
+   "kin",
+   "lug",
+   "mlg",
+   "nbl"
+  ],
+  "lang_complete": false,
+  "source_url": "https://l10n.gnome.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Bemba",
+   "Hausa",
+   "Igbo",
+   "Kinyarwanda",
+   "Luganda",
+   "Malagasy",
+   "South Ndebele"
+  ],
+  "lang_search": "afr amh bem hau ibo kin lug mlg nbl Afrikaans Amharic Bemba Hausa Igbo Kinyarwanda Luganda Malagasy South Ndebele  amarinya   ibo ikinyarwanda  malgache"
+ },
+ {
+  "id": "wura",
+  "name": "WURA Web Corpus",
+  "modality": [
+   "text"
+  ],
+  "licence": "Apache-2.0 (collection)",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 730308,
+  "lang_count": 17,
+  "langs": [
+   "afr",
+   "amh",
+   "hau",
+   "ibo",
+   "kin",
+   "mlg",
+   "nya",
+   "orm",
+   "sna"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/castorini/wura",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Hausa",
+   "Igbo",
+   "Kinyarwanda",
+   "Malagasy",
+   "Chichewa",
+   "Oromo",
+   "Shona"
+  ],
+  "lang_search": "afr amh hau ibo kin mlg nya orm sna Afrikaans Amharic Hausa Igbo Kinyarwanda Malagasy Chichewa Oromo Shona  amarinya  ibo ikinyarwanda malgache chewa nyanja afaan oromoo chishona"
+ },
+ {
+  "id": "bible_hf",
+  "name": "eBible / BibleNLP",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "PD / CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 700682,
+  "lang_count": 39,
+  "langs": [
+   "ewe",
+   "gaz",
+   "hau"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/christos-c/bible-corpus",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Ewe",
+   "Oromo",
+   "Hausa"
+  ],
+  "lang_search": "ewe gaz hau Ewe Oromo Hausa  afaan oromoo"
+ },
+ {
+  "id": "wikipedia",
+  "name": "Wikipedia",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "audited",
+  "records": 587518,
+  "lang_count": 42,
+  "langs": [
+   "afr",
+   "amh",
+   "bam",
+   "ewe",
+   "ful",
+   "fon",
+   "hau",
+   "ibo"
+  ],
+  "lang_complete": false,
+  "source_url": "https://wikipedia.org",
+  "note": "Share-alike propagates through any derivative. Cannot be combined with NC sources in a single released dataset.",
+  "warning": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "Encyclopedic text",
+  "lang_text": "80+ AF langs",
+  "licence_audit": "CC-BY-SA 4.0",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Bambara",
+   "Ewe",
+   "Fula",
+   "Fon",
+   "Hausa",
+   "Igbo"
+  ],
+  "lang_search": "afr amh bam ewe ful fon hau ibo Afrikaans Amharic Bambara Ewe Fula Fon Hausa Igbo  amarinya bamanankan  fulfulde pulaar fulani   ibo 80+ AF langs"
+ },
+ {
+  "id": "leipzig",
+  "name": "Leipzig Corpora",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY (collection)",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 493191,
+  "lang_count": 5,
+  "langs": [
+   "hau",
+   "ibo",
+   "mkw",
+   "swa",
+   "wol"
+  ],
+  "lang_complete": true,
+  "source_url": "https://wortschatz.uni-leipzig.de",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Hausa",
+   "Igbo",
+   "Kituba",
+   "Swahili",
+   "Wolof"
+  ],
+  "lang_search": "hau ibo mkw swa wol Hausa Igbo Kituba Swahili Wolof  ibo  kiswahili"
+ },
+ {
+  "id": "globalvoices",
+  "name": "Global Voices",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 452303,
+  "lang_count": 4,
+  "langs": [
+   "amh",
+   "mlg",
+   "swa",
+   "yor"
+  ],
+  "lang_complete": true,
+  "source_url": "https://globalvoices.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Amharic",
+   "Malagasy",
+   "Swahili",
+   "Yoruba"
+  ],
+  "lang_search": "amh mlg swa yor Amharic Malagasy Swahili Yoruba amarinya malgache kiswahili yorùbá"
+ },
+ {
+  "id": "pmg_hansard",
+  "name": "SA Parliament Hansard (PMG)",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 398847,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "https://api.pmg.org.za",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "mot_voa",
+  "name": "MOT / VOA News",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 378730,
+  "lang_count": 11,
+  "langs": [
+   "amh",
+   "bam",
+   "hau",
+   "kin",
+   "lin",
+   "orm",
+   "sna",
+   "som",
+   "swa"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/bltlab/mot",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Amharic",
+   "Bambara",
+   "Hausa",
+   "Kinyarwanda",
+   "Lingala",
+   "Oromo",
+   "Shona",
+   "Somali",
+   "Swahili"
+  ],
+  "lang_search": "amh bam hau kin lin orm sna som swa Amharic Bambara Hausa Kinyarwanda Lingala Oromo Shona Somali Swahili amarinya bamanankan  ikinyarwanda  afaan oromoo chishona  kiswahili"
+ },
+ {
+  "id": "waxal_transcripts",
+  "name": "WAXAL",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t4b",
+  "basis": "audited",
+  "records": 366567,
+  "lang_count": 16,
+  "langs": [
+   "ach",
+   "aka",
+   "amh",
+   "ful",
+   "lin",
+   "lug",
+   "mlg",
+   "nyn"
+  ],
+  "lang_complete": false,
+  "source_url": "https://huggingface.co/datasets/peureu/WAXAL",
+  "note": "Case B (paper). Per-provider terms include share-alike and non-commercial clauses not reflected in the uniform CC-BY label.",
+  "warning": "Contradicts per-provider terms",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "Speech",
+  "lang_text": "Lingala, Hausa, Igbo, Yoruba, Makerere-sourced, +others",
+  "licence_audit": "Declared: CC-BY 4.0",
+  "lang_names": [
+   "Acholi",
+   "Akan",
+   "Amharic",
+   "Fula",
+   "Lingala",
+   "Luganda",
+   "Malagasy",
+   "Runyankole"
+  ],
+  "lang_search": "ach aka amh ful lin lug mlg nyn Acholi Akan Amharic Fula Lingala Luganda Malagasy Runyankole   amarinya fulfulde pulaar fulani   malgache  Lingala, Hausa, Igbo, Yoruba, Makerere-sourced, +others"
+ },
+ {
+  "id": "wikimatrix",
+  "name": "WikiMatrix",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY-SA (collection)",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 265964,
+  "lang_count": 2,
+  "langs": [
+   "mlg",
+   "swa"
+  ],
+  "lang_complete": true,
+  "source_url": "https://github.com/facebookresearch/LASER/tree/main/tasks/WikiMatrix",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Malagasy",
+   "Swahili"
+  ],
+  "lang_search": "mlg swa Malagasy Swahili malgache kiswahili"
+ },
+ {
+  "id": "govza_cabinet",
+  "name": "SA Cabinet Statements",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 187855,
+  "lang_count": 10,
+  "langs": [
+   "afr",
+   "nbl",
+   "nso",
+   "sot",
+   "ssw",
+   "tsn",
+   "tso",
+   "ven",
+   "xho",
+   "zul"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/dsfsi/govza-sa-cabinet-statements-sentence-aligned",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "South Ndebele",
+   "Northern Sotho",
+   "Southern Sotho",
+   "Swazi",
+   "Tswana",
+   "Tsonga",
+   "Venda",
+   "Xhosa",
+   "Zulu"
+  ],
+  "lang_search": "afr nbl nso sot ssw tsn tso ven xho zul Afrikaans South Ndebele Northern Sotho Southern Sotho Swazi Tswana Tsonga Venda Xhosa Zulu   sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu"
+ },
+ {
+  "id": "rwanda_gazette",
+  "name": "Rwanda Official Gazette",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 168921,
+  "lang_count": 1,
+  "langs": [
+   "kin"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/DigitalUmuganda/NMT_Rwandan-Gazette_parallel_data_en_kin",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Kinyarwanda"
+  ],
+  "lang_search": "kin Kinyarwanda ikinyarwanda"
+ },
+ {
+  "id": "salt",
+  "name": "Sunbird SALT",
+  "modality": [
+   "parallel",
+   "speech"
+  ],
+  "licence": "Apache-2.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 148023,
+  "lang_count": 6,
+  "langs": [
+   "ach",
+   "lgg",
+   "lug",
+   "nyn",
+   "teo"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/SunbirdAI/salt",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Acholi",
+   "Lugbara",
+   "Luganda",
+   "Runyankole",
+   "Ateso"
+  ],
+  "lang_search": "ach lgg lug nyn teo Acholi Lugbara Luganda Runyankole Ateso"
+ },
+ {
+  "id": "masakhaner2",
+  "name": "MasakhaNER 2.0",
+  "modality": [
+   "annotation"
+  ],
+  "licence": "CC BY 4.0 (annotation)",
+  "tier": "t2",
+  "basis": "audited",
+  "records": 144618,
+  "lang_count": 19,
+  "langs": [
+   "bam",
+   "bbj",
+   "ewe",
+   "fon",
+   "hau",
+   "ibo",
+   "kin",
+   "lug",
+   "luo",
+   "mos"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/masakhane-io/masakhane-ner",
+  "note": "Community-led, well-documented. A model for license clarity in African NLP.",
+  "warning": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "NER annotations",
+  "lang_text": "20 AF langs",
+  "licence_audit": "CC-BY 4.0",
+  "lang_names": [
+   "Bambara",
+   "Ghomálá'",
+   "Ewe",
+   "Fon",
+   "Hausa",
+   "Igbo",
+   "Kinyarwanda",
+   "Luganda",
+   "Luo",
+   "Mooré"
+  ],
+  "lang_search": "bam bbj ewe fon hau ibo kin lug luo mos Bambara Ghomálá' Ewe Fon Hausa Igbo Kinyarwanda Luganda Luo Mooré bamanankan     ibo ikinyarwanda    20 AF langs"
+ },
+ {
+  "id": "kallaama",
+  "name": "KALLAAMA",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 89824,
+  "lang_count": 2,
+  "langs": [
+   "fuf",
+   "wol"
+  ],
+  "lang_complete": true,
+  "source_url": "https://github.com/gauthelo/kallaama-speech-dataset",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Fula",
+   "Wolof"
+  ],
+  "lang_search": "fuf wol Fula Wolof fulfulde pulaar fulani"
+ },
+ {
+  "id": "supplementary",
+  "name": "Supplementary (SIB-200 / Belebele / AfriXNLI)",
+  "modality": [
+   "benchmark"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 86695,
+  "lang_count": 99,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/masakhane-io",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "masakhane_small",
+  "name": "Masakhane small datasets (NTREX + AfriADR)",
+  "modality": [
+   "benchmark",
+   "parallel"
+  ],
+  "licence": "CC BY-SA 4.0 / Apache-2.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 83688,
+  "lang_count": 29,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": false,
+  "source_url": "https://huggingface.co/masakhane",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "nchlt",
+  "name": "NCHLT SA Text Corpus",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 2.5 ZA",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 80460,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "https://repo.sadilar.org/handle/20.500.12185/7",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "kenyan_lrl",
+  "name": "Kenyan LRL",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 78080,
+  "lang_count": 3,
+  "langs": [
+   "dav",
+   "kln",
+   "luo"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/Sunbird/kenyan-lrl",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Taita",
+   "Kalenjin",
+   "Luo"
+  ],
+  "lang_search": "dav kln luo Taita Kalenjin Luo"
+ },
+ {
+  "id": "fleurs_transcripts",
+  "name": "FLEURS",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 64920,
+  "lang_count": 18,
+  "langs": [
+   "afr",
+   "amh",
+   "ful",
+   "hau",
+   "ibo",
+   "lug",
+   "luo",
+   "nso",
+   "nya"
+  ],
+  "lang_complete": false,
+  "source_url": "https://huggingface.co/datasets/google/fleurs",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Fula",
+   "Hausa",
+   "Igbo",
+   "Luganda",
+   "Luo",
+   "Northern Sotho",
+   "Chichewa"
+  ],
+  "lang_search": "afr amh ful hau ibo lug luo nso nya Afrikaans Amharic Fula Hausa Igbo Luganda Luo Northern Sotho Chichewa  amarinya fulfulde pulaar fulani  ibo   sepedi chewa nyanja"
+ },
+ {
+  "id": "naijasenti",
+  "name": "NaijaSenti",
+  "modality": [
+   "annotation"
+  ],
+  "licence": "Restricted (Twitter)",
+  "tier": "t5",
+  "basis": "declared",
+  "records": 63550,
+  "lang_count": 4,
+  "langs": [
+   "hau",
+   "ibo",
+   "pcm",
+   "yor"
+  ],
+  "lang_complete": true,
+  "source_url": "",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Hausa",
+   "Igbo",
+   "Nigerian Pidgin",
+   "Yoruba"
+  ],
+  "lang_search": "hau ibo pcm yor Hausa Igbo Nigerian Pidgin Yoruba  ibo  yorùbá"
+ },
+ {
+  "id": "ebible_additions",
+  "name": "eBible additions (gur/isn/kiz/orm)",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "PD / CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 62703,
+  "lang_count": 4,
+  "langs": [
+   "orm"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/BibleNLP/ebible",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Oromo"
+  ],
+  "lang_search": "orm Oromo afaan oromoo"
+ },
+ {
+  "id": "digitalumuganda_kin",
+  "name": "DigitalUmuganda Kinyarwanda MT",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 44491,
+  "lang_count": 1,
+  "langs": [
+   "kin"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/DigitalUmuganda/kinyarwanda-english-machine-translation-dataset",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Kinyarwanda"
+  ],
+  "lang_search": "kin Kinyarwanda ikinyarwanda"
+ },
+ {
+  "id": "flores200",
+  "name": "FLORES-200",
+  "modality": [
+   "benchmark",
+   "parallel"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "audited",
+  "records": 36432,
+  "lang_count": 36,
+  "langs": [
+   "afr",
+   "aka",
+   "amh",
+   "bem",
+   "ewe",
+   "fon",
+   "fuv",
+   "gaz",
+   "hau"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/facebookresearch/flores",
+  "note": "Permissive for benchmarking; viral for derivatives. Widely treated as permissive in practice.",
+  "warning": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "kind": "Parallel benchmark",
+  "lang_text": "200 (incl. 40+ AF)",
+  "licence_audit": "CC-BY-SA 4.0",
+  "lang_names": [
+   "Afrikaans",
+   "Akan",
+   "Amharic",
+   "Bemba",
+   "Ewe",
+   "Fon",
+   "Fulfulde",
+   "Oromo",
+   "Hausa"
+  ],
+  "lang_search": "afr aka amh bem ewe fon fuv gaz hau Afrikaans Akan Amharic Bemba Ewe Fon Fulfulde Oromo Hausa   amarinya    fula fulani afaan oromoo  200 (incl. 40+ AF)"
+ },
+ {
+  "id": "tico19",
+  "name": "TICO-19",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 34712,
+  "lang_count": 13,
+  "langs": [
+   "amh",
+   "fuv",
+   "hau",
+   "kin",
+   "lin",
+   "lug",
+   "orm",
+   "som",
+   "swa"
+  ],
+  "lang_complete": false,
+  "source_url": "https://tico-19.github.io",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Amharic",
+   "Fulfulde",
+   "Hausa",
+   "Kinyarwanda",
+   "Lingala",
+   "Luganda",
+   "Oromo",
+   "Somali",
+   "Swahili"
+  ],
+  "lang_search": "amh fuv hau kin lin lug orm som swa Amharic Fulfulde Hausa Kinyarwanda Lingala Luganda Oromo Somali Swahili amarinya fula fulani  ikinyarwanda   afaan oromoo  kiswahili"
+ },
+ {
+  "id": "irokobench",
+  "name": "IrokoBench",
+  "modality": [
+   "benchmark"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 31337,
+  "lang_count": 13,
+  "langs": [
+   "amh",
+   "ewe",
+   "hau",
+   "ibo",
+   "kin",
+   "lin",
+   "lug",
+   "sna",
+   "swa",
+   "twi"
+  ],
+  "lang_complete": false,
+  "source_url": "https://github.com/masakhane-io/irokobench",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Amharic",
+   "Ewe",
+   "Hausa",
+   "Igbo",
+   "Kinyarwanda",
+   "Lingala",
+   "Luganda",
+   "Shona",
+   "Swahili",
+   "Twi"
+  ],
+  "lang_search": "amh ewe hau ibo kin lin lug sna swa twi Amharic Ewe Hausa Igbo Kinyarwanda Lingala Luganda Shona Swahili Twi amarinya   ibo ikinyarwanda   chishona kiswahili"
+ },
+ {
+  "id": "kentrans",
+  "name": "KenTrans",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 31187,
+  "lang_count": 2,
+  "langs": [
+   "luo",
+   "luy"
+  ],
+  "lang_complete": true,
+  "source_url": "https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NOAT0W",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Luo",
+   "Luhya"
+  ],
+  "lang_search": "luo luy Luo Luhya"
+ },
+ {
+  "id": "ud_treebanks",
+  "name": "Universal Dependencies (African treebanks)",
+  "modality": [
+   "annotation"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 18268,
+  "lang_count": 8,
+  "langs": [
+   "afr",
+   "amh",
+   "bam",
+   "hau",
+   "pcm",
+   "wol",
+   "yor"
+  ],
+  "lang_complete": false,
+  "source_url": "https://universaldependencies.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Bambara",
+   "Hausa",
+   "Nigerian Pidgin",
+   "Wolof",
+   "Yoruba"
+  ],
+  "lang_search": "afr amh bam hau pcm wol yor Afrikaans Amharic Bambara Hausa Nigerian Pidgin Wolof Yoruba  amarinya bamanankan    yorùbá"
+ },
+ {
+  "id": "paracrawl",
+  "name": "ParaCrawl",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC0-1.0 (collection)",
+  "tier": "t1",
+  "basis": "declared",
+  "records": 14879,
+  "lang_count": 1,
+  "langs": [
+   "som"
+  ],
+  "lang_complete": true,
+  "source_url": "https://paracrawl.eu",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Somali"
+  ],
+  "lang_search": "som Somali"
+ },
+ {
+  "id": "africanstorybook",
+  "name": "African Storybook Project",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 14204,
+  "lang_count": 75,
+  "langs": [
+   "afr",
+   "amh",
+   "bem"
+  ],
+  "lang_complete": false,
+  "source_url": "https://www.africanstorybook.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Amharic",
+   "Bemba"
+  ],
+  "lang_search": "afr amh bem Afrikaans Amharic Bemba  amarinya"
+ },
+ {
+  "id": "translatewiki",
+  "name": "TranslateWiki",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY-SA 3.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 10456,
+  "lang_count": 4,
+  "langs": [
+   "sot",
+   "swa",
+   "xho",
+   "zul"
+  ],
+  "lang_complete": true,
+  "source_url": "https://translatewiki.net",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Southern Sotho",
+   "Swahili",
+   "Xhosa",
+   "Zulu"
+  ],
+  "lang_search": "sot swa xho zul Southern Sotho Swahili Xhosa Zulu sesotho kiswahili isixhosa isizulu"
+ },
+ {
+  "id": "hornmt",
+  "name": "HornMT",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 10149,
+  "lang_count": 1,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://github.com/asmelashteka/HornMT",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [],
+  "lang_search": ""
+ },
+ {
+  "id": "data4good_luganda",
+  "name": "Data4Good Luganda",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC0-1.0",
+  "tier": "t1",
+  "basis": "declared",
+  "records": 9801,
+  "lang_count": 1,
+  "langs": [
+   "lug"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/Sunbird/data4good-luganda",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Luganda"
+  ],
+  "lang_search": "lug Luganda"
+ },
+ {
+  "id": "openslr_satts",
+  "name": "OpenSLR SLR32 SA TTS",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 8124,
+  "lang_count": 4,
+  "langs": [
+   "afr",
+   "sot",
+   "tsn",
+   "xho"
+  ],
+  "lang_complete": true,
+  "source_url": "https://www.openslr.org/32/",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans",
+   "Southern Sotho",
+   "Tswana",
+   "Xhosa"
+  ],
+  "lang_search": "afr sot tsn xho Afrikaans Southern Sotho Tswana Xhosa  sesotho setswana isixhosa"
+ },
+ {
+  "id": "udhr",
+  "name": "UDHR",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Public Domain",
+  "tier": "t1",
+  "basis": "declared",
+  "records": 6087,
+  "lang_count": 1,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://github.com/unicode-org/udhr",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [],
+  "lang_search": ""
+ },
+ {
+  "id": "openslr_slr86",
+  "name": "OpenSLR SLR86 Yoruba TTS",
+  "modality": [
+   "speech"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 3023,
+  "lang_count": 1,
+  "langs": [
+   "yor"
+  ],
+  "lang_complete": true,
+  "source_url": "https://www.openslr.org/86/",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Yoruba"
+  ],
+  "lang_search": "yor Yoruba yorùbá"
+ },
+ {
+  "id": "kencorpus",
+  "name": "Kencorpus",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 2745,
+  "lang_count": 1,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://github.com/CENTRE-FOR-SMART-CULTURE/kencorpus",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [],
+  "lang_search": ""
+ },
+ {
+  "id": "emakhuwa",
+  "name": "Emakhuwa FLORES+ (LIACC)",
+  "modality": [
+   "benchmark",
+   "parallel"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 2009,
+  "lang_count": 1,
+  "langs": [
+   "vmw"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/LIACC/Emakhuwa-FLORES",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Emakhuwa"
+  ],
+  "lang_search": "vmw Emakhuwa"
+ },
+ {
+  "id": "ynq",
+  "name": "Y-NQ (Yoruba Q&A)",
+  "modality": [
+   "benchmark"
+  ],
+  "licence": "Apache-2.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 1073,
+  "lang_count": 1,
+  "langs": [
+   "yor"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/facebook/Y-NQ",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Yoruba"
+  ],
+  "lang_search": "yor Yoruba yorùbá"
+ },
+ {
+  "id": "af_wikibooks",
+  "name": "Afrikaans Wikibooks",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 847,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "https://af.wikibooks.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "af_wikiquote",
+  "name": "Afrikaans Wikiquote",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY-SA 4.0",
+  "tier": "t3",
+  "basis": "declared",
+  "records": 729,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "https://af.wikiquote.org",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "common_corpus",
+  "name": "Common Corpus",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC (collection)",
+  "tier": "tu",
+  "basis": "declared",
+  "records": 422,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "vukuzenzele",
+  "name": "Vuk'uzenzele Magazine",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC BY 4.0",
+  "tier": "t2",
+  "basis": "declared",
+  "records": 182,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "https://huggingface.co/datasets/dsfsi/vukuzenzele-monolingual",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "wikidata_lexemes_af",
+  "name": "Wikidata lexemes (Afrikaans)",
+  "modality": [
+   "lexical"
+  ],
+  "licence": "unknown",
+  "tier": "tu",
+  "basis": "declared",
+  "records": 40,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "sunscholar_af",
+  "name": "SunScholar (Afrikaans)",
+  "modality": [
+   "text"
+  ],
+  "licence": "unknown",
+  "tier": "tu",
+  "basis": "declared",
+  "records": 4,
+  "lang_count": 1,
+  "langs": [
+   "afr"
+  ],
+  "lang_complete": true,
+  "source_url": "",
+  "note": "",
+  "warning": "",
+  "origin": "AfriBase source list",
+  "lang_names": [
+   "Afrikaans"
+  ],
+  "lang_search": "afr Afrikaans"
+ },
+ {
+  "id": "alffa-african-llw",
+  "name": "ALFFA (African LLW)",
+  "modality": [
+   "speech"
+  ],
+  "licence": "Mixed per-language",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4a",
+  "basis": "audited",
+  "note": "Per-language terms vary; several partitions are NC. Aggregate use requires per-partition review.",
+  "warning": "",
+  "kind": "Speech",
+  "lang_text": "Swahili, Amharic, Wolof, Hausa",
+  "lang_names": [],
+  "lang_search": "Swahili, Amharic, Wolof, Hausa"
+ },
+ {
+  "id": "congolese-radio-corpus",
+  "name": "Congolese Radio Corpus",
+  "modality": [
+   "speech"
+  ],
+  "licence": "Non-redistributable (link-only)",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t5",
+  "basis": "audited",
+  "note": "Case D (paper). 405 YouTube IDs referenced; 402 no longer accessible in a Feb 2026 audit. Reproducible portion ~14.4 hours versus hundreds originally claimed.",
+  "warning": "",
+  "kind": "Speech (YouTube-referenced)",
+  "lang_text": "Lingala, Kituba, Swahili",
+  "lang_names": [],
+  "lang_search": "Lingala, Kituba, Swahili"
+ },
+ {
+  "id": "europarl",
+  "name": "Europarl",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "No claim / public-interest reuse",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://www.statmt.org/europarl/",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t1",
+  "basis": "audited",
+  "note": "Commonly treated as public-domain-equivalent. Not African-language, included for methodology comparison.",
+  "warning": "",
+  "kind": "Parallel (EU proceedings)",
+  "lang_text": "21 EU",
+  "lang_names": [],
+  "lang_search": "21 EU"
+ },
+ {
+  "id": "feriji-27group",
+  "name": "Feriji (27Group)",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC-BY-NC 4.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4a",
+  "basis": "audited",
+  "note": "A principal Zarma resource. NC clause blocks combination with Wikipedia (T3) in any published dataset.",
+  "warning": "",
+  "kind": "Zarma parallel",
+  "lang_text": "Zarma (dje)",
+  "lang_names": [],
+  "lang_search": "Zarma (dje)"
+ },
+ {
+  "id": "isizulu-isixhosa-news-scrapes-ad-hoc",
+  "name": "IsiZulu / IsiXhosa news scrapes (ad-hoc)",
+  "modality": [
+   "text"
+  ],
+  "licence": "Publisher ToS (generally restrictive)",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t5",
+  "basis": "audited",
+  "note": "A recurring pattern: news scrapes treated as \"fair use\" for research, but redistribution terms are rarely actually compatible.",
+  "warning": "",
+  "kind": "Web scrapes",
+  "lang_text": "Zulu, Xhosa",
+  "lang_names": [],
+  "lang_search": "Zulu, Xhosa"
+ },
+ {
+  "id": "jw300",
+  "name": "JW300",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Formerly released as \"open\"",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t5",
+  "basis": "audited",
+  "note": "Case A (paper). OPUS removed the corpus following a CIPIT Nairobi audit confirming the violation. Downstream models may still carry contaminated provenance.",
+  "warning": "In breach of source Terms of Service",
+  "kind": "Parallel (religious)",
+  "lang_text": "300+ incl. many AF",
+  "lang_names": [],
+  "lang_search": "300+ incl. many AF"
+ },
+ {
+  "id": "kongo-wikipedia-kgwiki",
+  "name": "Kongo Wikipedia (kgwiki)",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC-BY-SA 4.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://kg.wikipedia.org",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t3",
+  "basis": "audited",
+  "note": "Notable finding: content under the ISO code kg is in fact written in Kituba. 1,200+ articles frequently misattributed by researchers.",
+  "warning": "",
+  "kind": "Encyclopedic text",
+  "lang_text": "Actually Kituba (ktu/mkw)",
+  "lang_names": [],
+  "lang_search": "Actually Kituba (ktu/mkw)"
+ },
+ {
+  "id": "lelapa-ai-inkuba-vulavula",
+  "name": "Lelapa AI Inkuba / Vulavula",
+  "modality": [
+   "speech",
+   "parallel"
+  ],
+  "licence": "CC-BY 4.0 (parts) / Proprietary terms (parts)",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://lelapa.ai",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t2",
+  "basis": "audited",
+  "note": "Open partitions are cleanly licensed; proprietary partitions require permission. Strong documentation overall.",
+  "warning": "",
+  "kind": "MT / speech",
+  "lang_text": "Zulu, Xhosa, Sotho, Swahili, etc.",
+  "lang_names": [],
+  "lang_search": "Zulu, Xhosa, Sotho, Swahili, etc."
+ },
+ {
+  "id": "mafand-mt",
+  "name": "MAFAND-MT",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC-BY-NC 4.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://github.com/masakhane-io/lafand-mt",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4a",
+  "basis": "audited",
+  "note": "Non-commercial restriction propagates to any dataset built from it. Cannot be combined with CC-BY-SA sources.",
+  "warning": "",
+  "kind": "MT parallel",
+  "lang_text": "16 AF langs",
+  "lang_names": [],
+  "lang_search": "16 AF langs"
+ },
+ {
+  "id": "mc4-african-subsets",
+  "name": "mC4 (African subsets)",
+  "modality": [
+   "text"
+  ],
+  "licence": "ODC-BY 1.0 (corpus)",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://www.tensorflow.org/datasets/catalog/c4",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t2",
+  "basis": "audited",
+  "note": "Open data license with attribution. Source web pages retain their own rights; corpus redistribution is permitted.",
+  "warning": "",
+  "kind": "Web crawl",
+  "lang_text": "100+ AF langs",
+  "lang_names": [],
+  "lang_search": "100+ AF langs"
+ },
+ {
+  "id": "openai-whisper-training-data-african-languages",
+  "name": "OpenAI Whisper training data (African languages)",
+  "modality": [
+   "speech"
+  ],
+  "licence": "Not released",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t5",
+  "basis": "audited",
+  "note": "Underlying training data not available for audit. Included for completeness of the provenance landscape; not a usable source.",
+  "warning": "",
+  "kind": "Speech (unpublished)",
+  "lang_text": "Undisclosed",
+  "lang_names": [],
+  "lang_search": "Undisclosed"
+ },
+ {
+  "id": "opus-gnome-kde-ubuntu",
+  "name": "OPUS · GNOME / KDE / Ubuntu",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Project-specific (often GPL / LGPL / CC-BY)",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://opus.nlpl.eu",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t2",
+  "basis": "audited",
+  "note": "Often aggregated as \"open\"; in practice each project's terms must be honored. Attribution and upstream notice required.",
+  "warning": "",
+  "kind": "Localization parallel",
+  "lang_text": "100+",
+  "lang_names": [],
+  "lang_search": "100+"
+ },
+ {
+  "id": "opus-opensubtitles",
+  "name": "OPUS · OpenSubtitles",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Subtitle-source terms",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://opus.nlpl.eu",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t5",
+  "basis": "audited",
+  "note": "Subtitle sources typically prohibit redistribution. Commonly used in NLP; rarely cited with its actual license status.",
+  "warning": "",
+  "kind": "Parallel subtitles",
+  "lang_text": "60+",
+  "lang_names": [],
+  "lang_search": "60+"
+ },
+ {
+  "id": "oscar-shuffled",
+  "name": "OSCAR (shuffled)",
+  "modality": [
+   "text"
+  ],
+  "licence": "CC0 on the cleaned corpus",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://oscar-project.org",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t1",
+  "basis": "audited",
+  "note": "Corpus license is CC0; individual source documents may carry their own rights. Downstream risk is upstream content, not the corpus itself.",
+  "warning": "",
+  "kind": "Web crawl",
+  "lang_text": "150+",
+  "lang_names": [],
+  "lang_search": "150+"
+ },
+ {
+  "id": "quran-translations-non-tanzil-mirrors",
+  "name": "Quran translations (non-Tanzil mirrors)",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Various; often ND by convention",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4b",
+  "basis": "audited",
+  "note": "Mirrors routinely carry implicit NoDerivs conventions even when CC labels suggest otherwise. Verify against primary source.",
+  "warning": "",
+  "kind": "Religious parallel",
+  "lang_text": "40+",
+  "lang_names": [],
+  "lang_search": "40+"
+ },
+ {
+  "id": "tanzil",
+  "name": "Tanzil",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "Declared: CC-BY 3.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://tanzil.net/trans/",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4b",
+  "basis": "audited",
+  "note": "Case C (paper). Hidden NoDerivs clause on the Tanzil license page, not represented in aggregator metadata.",
+  "warning": "License page explicitly prohibits modification",
+  "kind": "Quran translations",
+  "lang_text": "40+ (incl. AF)",
+  "lang_names": [],
+  "lang_search": "40+ (incl. AF)"
+ },
+ {
+  "id": "ted-talks-wit3",
+  "name": "TED Talks (WIT3)",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC-BY-NC-ND 4.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "https://wit3.fbk.eu",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4b",
+  "basis": "audited",
+  "note": "NoDerivs clause makes WIT3 unusable as a source for published annotation datasets or fine-tuning sets.",
+  "warning": "",
+  "kind": "Parallel transcripts",
+  "lang_text": "100+",
+  "lang_names": [],
+  "lang_search": "100+"
+ },
+ {
+  "id": "wolof-lafand-ugnet",
+  "name": "Wolof · Lafand / UGnet",
+  "modality": [
+   "parallel"
+  ],
+  "licence": "CC-BY-NC 4.0",
+  "records": null,
+  "lang_count": 0,
+  "langs": [],
+  "lang_complete": false,
+  "source_url": "",
+  "origin": "Open but Unvetted (RAIL 2026 at LREC 2026)",
+  "tier": "t4a",
+  "basis": "audited",
+  "note": "Same NC propagation as MAFAND. Practitioners often overlook the downstream effect on dataset licensing.",
+  "warning": "",
+  "kind": "MT parallel",
+  "lang_text": "Wolof (wol)",
+  "lang_names": [],
+  "lang_search": "Wolof (wol)"
+ }
+]

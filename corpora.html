@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Text Corpora Index · African-language NLP · Arktos AI Lab</title>
-<meta name="description" content="Text Corpora Index for African-language NLP: license tiers for the corpus families reviewed in Open but Unvetted." />
+<title>African-language Corpora Catalogue · Search by language, task and licence · Arktos AI Lab</title>
+<meta name="description" content="Searchable catalogue of African-language text, parallel and speech corpora with licence tiers, record counts and sources. Free, no sign-up, no tracking." />
 <link rel="canonical" href="https://arktosailab.com/corpora.html" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Arktos AI Lab" />
-<meta property="og:title" content="Text Corpora Index · African-language NLP · Arktos AI Lab" />
-<meta property="og:description" content="Text Corpora Index for African-language NLP: license tiers for the corpus families reviewed in Open but Unvetted." />
+<meta property="og:title" content="African-language Corpora Catalogue · Arktos AI Lab" />
+<meta property="og:description" content="Searchable catalogue of African-language corpora with licence tiers." />
 <meta property="og:url" content="https://arktosailab.com/corpora.html" />
 <meta property="og:image" content="https://arktosailab.com/assets/arktos-bear.png" />
 <meta name="twitter:card" content="summary" />
@@ -194,6 +194,38 @@
   footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px;color:#8A8F95;font-size:11px;text-transform:uppercase;letter-spacing:0.1em}
   footer a{color:var(--white);text-decoration:none;opacity:0.85}
   footer a:hover{opacity:1}
+
+  .search{margin:34px 0 0;display:grid;gap:14px}
+  .search label.big{display:block}
+  .search input[type=search]{width:100%;box-sizing:border-box;font:400 22px var(--serif);padding:16px 18px;border:1px solid var(--ink);background:var(--white);color:var(--ink);border-radius:0}
+  .search input[type=search]:focus{outline:3px solid #9bb7d6;outline-offset:1px}
+  .facets{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;font-family:var(--mono);font-size:11px;letter-spacing:0.06em;text-transform:uppercase;color:var(--muted)}
+  .facets .grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+  .facets button.chip{font:inherit;letter-spacing:inherit;text-transform:inherit;padding:5px 10px;border:1px solid var(--ink);background:var(--white);color:var(--ink);cursor:pointer}
+  .facets button.chip[aria-pressed=true]{background:var(--ink);color:var(--white)}
+  .facets select{font:inherit;letter-spacing:inherit;padding:5px 8px;border:1px solid var(--ink);background:var(--white);color:var(--ink)}
+  .status{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin:18px 0 6px;font-family:var(--mono);font-size:12px;color:var(--muted)}
+  .status button{font:inherit;border:0;background:none;color:var(--ink);text-decoration:underline;cursor:pointer;padding:0}
+  ul.results{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+  ul.results li{display:grid;grid-template-columns:1fr 150px;gap:8px 28px;padding:20px 0;border-bottom:1px solid var(--hair)}
+  @media (max-width:720px){ul.results li{grid-template-columns:1fr}}
+  .r-name{font:500 20px var(--serif);letter-spacing:-0.01em;margin:0 0 6px}
+  .r-name a{color:inherit;text-decoration:none;border-bottom:1px solid var(--hair)}
+  .r-name a:hover{border-bottom-color:var(--ink)}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+  .tag{font:11px var(--mono);letter-spacing:0.05em;text-transform:uppercase;border:1px solid var(--hair);padding:2px 7px;color:var(--ink)}
+  .r-langs{font:13px var(--mono);margin:0 0 6px;overflow-wrap:anywhere}
+  ul.results li>div{min-width:0}
+  .r-lic{overflow-wrap:anywhere}
+  .r-note{margin:6px 0 0;font-size:15px;line-height:1.5;color:#1a1d21;max-width:78ch}
+  .r-warn{margin:6px 0 0;font:italic 14px var(--serif);color:var(--t4b)}
+  .r-lic{font:12px var(--mono);letter-spacing:0.03em}
+  .r-lic .basis{display:block;color:var(--muted);margin-top:4px}
+  .r-side{text-align:left}
+  .tier-chip.tu{background:#8a949c}
+  .none{padding:40px 0;font-size:18px}
+  [hidden]{display:none !important}
+  .note{font-size:14px;color:var(--muted);max-width:80ch;margin:22px 0 0}
 </style>
 </head>
 <body data-page="corpora">
@@ -201,7 +233,7 @@
 <div class="wrap">
   <div class="meta">
     <div><span class="dot"></span>Arktos AI Lab · The Netherlands · Established 2025</div>
-    <div>Text Corpora Index · v0.3</div>
+    <div>Corpora Catalogue</div>
   </div>
 
   <nav class="primary">
@@ -220,330 +252,105 @@
   </nav>
 
   <header class="mast">
-    <div class="num">§ Text Corpora Index</div>
+    <div class="num">§ Corpora</div>
     <div>
-      <div class="kicker">African-language NLP · Text · License provenance</div>
-      <h1>The <em>Text Corpora</em> Index.</h1>
-      <p>A public, citable index of the <strong>text</strong> corpus families reviewed for <em>Open but Unvetted</em> (Proceedings of RAIL 2026 at LREC 2026). This index covers written-language resources only. Speech, audio, image, and video datasets are out of scope here, even where a listed project also ships those modalities. Each row is a license-tier assignment, verified against the primary license page rather than the dataset card. Intended as a working artifact for NLP practitioners building <strong>text</strong> datasets in African-language contexts.</p>
+      <div class="kicker">African-language NLP · Datasets · Licence provenance</div>
+      <h1>African-language <em>Corpora</em> Catalogue.</h1>
+      <p>Find text, parallel and speech corpora by language, task and licence. 72 datasets so far, each with its licence tier, record count and source. 24 were audited against the primary licence page for the paper <em>Open but Unvetted</em> (RAIL 2026 at LREC 2026); the rest carry the licence their publisher declares and are marked as such.</p>
     </div>
   </header>
 
-  <div class="embargo">
-    <div class="k">Subset</div>
-    <p>This index is a subset of the tier assignments in the published paper. The full machine-readable release, with citations and the compatibility matrix, is in preparation. Where this page and the paper differ, the paper is authoritative. Corrections and additions are welcome via LinkedIn.</p>
-  </div>
-
-  <!-- LEGEND -->
-  <section class="legend">
-    <h2>Tier Legend</h2>
-    <div>
-      <div class="legend-grid">
-        <div class="legend-item">
-          <span class="tier-chip t1">T1</span>
-          <div>
-            <div class="label">Public domain / CC0</div>
-            <div class="hint">No rights reserved. Freely combinable.</div>
-          </div>
-        </div>
-        <div class="legend-item">
-          <span class="tier-chip t2">T2</span>
-          <div>
-            <div class="label">Permissive (CC-BY, MIT, Apache)</div>
-            <div class="hint">Attribution-only. Commercial and derivative use allowed.</div>
-          </div>
-        </div>
-        <div class="legend-item">
-          <span class="tier-chip t3">T3</span>
-          <div>
-            <div class="label">Share-alike (CC-BY-SA)</div>
-            <div class="hint">Propagates. Derivatives must be released under the same license.</div>
-          </div>
-        </div>
-        <div class="legend-item">
-          <span class="tier-chip t4a">T4a</span>
-          <div>
-            <div class="label">NonCommercial (NC)</div>
-            <div class="hint">Research only. Incompatible with share-alike chains.</div>
-          </div>
-        </div>
-        <div class="legend-item">
-          <span class="tier-chip t4b">T4b</span>
-          <div>
-            <div class="label">No-Derivs (ND)</div>
-            <div class="hint">No derivative works permitted. Blocks annotation and fine-tuning datasets.</div>
-          </div>
-        </div>
-        <div class="legend-item">
-          <span class="tier-chip t5">T5</span>
-          <div>
-            <div class="label">Prohibited / ToS violation</div>
-            <div class="hint">Not permissible to redistribute. Retain only as reference.</div>
-          </div>
-        </div>
-      </div>
+  <section class="search" aria-label="Search the catalogue">
+    <label class="big" for="q"><span class="sr" style="position:absolute;left:-9999px">Search</span></label>
+    <input id="q" type="search" placeholder="Try: hausa speech, swahili parallel, CC0, benchmark, yoruba…" autocomplete="off" />
+    <div class="facets">
+      <div class="grp">Modality <button class="chip" type="button" data-mod="annotation" aria-pressed="false">annotation</button><button class="chip" type="button" data-mod="benchmark" aria-pressed="false">benchmark</button><button class="chip" type="button" data-mod="lexical" aria-pressed="false">lexical</button><button class="chip" type="button" data-mod="parallel" aria-pressed="false">parallel</button><button class="chip" type="button" data-mod="speech" aria-pressed="false">speech</button><button class="chip" type="button" data-mod="text" aria-pressed="false">text</button></div>
+      <div class="grp">Licence tier <button class="chip" type="button" data-tier="t1" aria-pressed="false">T1 Public</button><button class="chip" type="button" data-tier="t2" aria-pressed="false">T2 Permissive</button><button class="chip" type="button" data-tier="t3" aria-pressed="false">T3 Share-alike</button><button class="chip" type="button" data-tier="t4a" aria-pressed="false">T4a Non-commercial</button><button class="chip" type="button" data-tier="t4b" aria-pressed="false">T4b No derivatives</button><button class="chip" type="button" data-tier="t5" aria-pressed="false">T5 Prohibited</button><button class="chip" type="button" data-tier="tu" aria-pressed="false">T? Unverified</button></div>
+      <div class="grp"><label for="lang">Language</label><select id="lang"><option value="">any</option><option value="ach">Acholi</option><option value="afr">Afrikaans</option><option value="aka">Akan</option><option value="amh">Amharic</option><option value="teo">Ateso</option><option value="bam">Bambara</option><option value="bem">Bemba</option><option value="ber">Berber</option><option value="nya">Chichewa</option><option value="dyu">Dyula</option><option value="vmw">Emakhuwa</option><option value="ewe">Ewe</option><option value="fon">Fon</option><option value="fuf">Fula</option><option value="ful">Fula</option><option value="fuv">Fulfulde</option><option value="bbj">Ghomálá&#x27;</option><option value="hau">Hausa</option><option value="ibo">Igbo</option><option value="kab">Kabyle</option><option value="kln">Kalenjin</option><option value="kwy">Kikongo</option><option value="kin">Kinyarwanda</option><option value="ktu">Kituba</option><option value="mkw">Kituba</option><option value="lin">Lingala</option><option value="lug">Luganda</option><option value="lgg">Lugbara</option><option value="luy">Luhya</option><option value="luo">Luo</option><option value="mlg">Malagasy</option><option value="mos">Mooré</option><option value="pcm">Nigerian Pidgin</option><option value="nso">Northern Sotho</option><option value="gaz">Oromo</option><option value="orm">Oromo</option><option value="nyn">Runyankole</option><option value="sna">Shona</option><option value="som">Somali</option><option value="nbl">South Ndebele</option><option value="sot">Southern Sotho</option><option value="swa">Swahili</option><option value="ssw">Swazi</option><option value="dav">Taita</option><option value="lua">Tshiluba</option><option value="tso">Tsonga</option><option value="tsn">Tswana</option><option value="twi">Twi</option><option value="ven">Venda</option><option value="wol">Wolof</option><option value="xho">Xhosa</option><option value="yor">Yoruba</option><option value="dje">Zarma</option><option value="zul">Zulu</option></select></div>
+      <div class="grp"><button class="chip" type="button" id="aud" aria-pressed="false">Audited only</button></div>
+      <div class="grp"><label for="sort">Sort</label><select id="sort"><option value="rel">relevance</option><option value="rec">most records</option><option value="name">name A to Z</option></select></div>
     </div>
   </section>
 
-  <!-- CONTROLS -->
-  <section class="controls" aria-label="Filters">
-    <div class="search">
-      <input id="q" type="text" placeholder="Search corpora, languages, licenses…" aria-label="Search" />
-    </div>
-    <div class="filters" id="filters">
-      <button type="button" data-filter="all" class="on">All</button>
-      <button type="button" data-filter="t1">T1</button>
-      <button type="button" data-filter="t2">T2</button>
-      <button type="button" data-filter="t3">T3</button>
-      <button type="button" data-filter="t4a">T4a</button>
-      <button type="button" data-filter="t4b">T4b</button>
-      <button type="button" data-filter="t5">T5</button>
-    </div>
-    <div class="count" id="count">24 entries</div>
-  </section>
+  <div class="status"><span id="count" aria-live="polite">72 datasets</span><button type="button" id="reset" hidden>Clear filters</button></div>
 
-  <!-- TABLE -->
-  <section class="table-wrap">
-    <table class="corpora" id="tbl">
-      <thead>
-        <tr>
-          <th>Corpus</th>
-          <th class="hide-sm">Languages</th>
-          <th>Declared License</th>
-          <th>Tier</th>
-          <th class="hide-sm">Notes</th>
-          <th>Source</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr data-tier="t3" data-searchable="wikipedia (african language editions) encyclopedic text 80+ af langs cc-by-sa 4.0 share-alike propagates through any derivative. cannot be combined with nc sources in a single released dataset. ">
-      <td class="name">Wikipedia (African language editions)<span class="kind">Encyclopedic text</span></td>
-      <td class="langs hide-sm">80+ AF langs</td>
-      <td class="lic">CC-BY-SA 4.0</td>
-      <td class="tier"><span class="tier-chip t3">T3</span></td>
-      <td class="notes hide-sm">Share-alike propagates through any derivative. Cannot be combined with NC sources in a single released dataset.</td>
-      <td class="link"><a href="https://dumps.wikimedia.org" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t3" data-searchable="flores-200 parallel benchmark 200 (incl. 40+ af) cc-by-sa 4.0 permissive for benchmarking; viral for derivatives. widely treated as permissive in practice. ">
-      <td class="name">FLORES-200<span class="kind">Parallel benchmark</span></td>
-      <td class="langs hide-sm">200 (incl. 40+ AF)</td>
-      <td class="lic">CC-BY-SA 4.0</td>
-      <td class="tier"><span class="tier-chip t3">T3</span></td>
-      <td class="notes hide-sm">Permissive for benchmarking; viral for derivatives. Widely treated as permissive in practice.</td>
-      <td class="link"><a href="https://github.com/facebookresearch/flores" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t1" data-searchable="common voice speech 100+ (incl. kinyarwanda, luganda, hausa) cc0 public-domain dedication with community consent. one of the cleanest sources for african-language asr. ">
-      <td class="name">Common Voice<span class="kind">Speech</span></td>
-      <td class="langs hide-sm">100+ (incl. Kinyarwanda, Luganda, Hausa)</td>
-      <td class="lic">CC0</td>
-      <td class="tier"><span class="tier-chip t1">T1</span></td>
-      <td class="notes hide-sm">Public-domain dedication with community consent. One of the cleanest sources for African-language ASR.</td>
-      <td class="link"><a href="https://commonvoice.mozilla.org" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t1" data-searchable="oscar (shuffled) web crawl 150+ cc0 on the cleaned corpus corpus license is cc0; individual source documents may carry their own rights. downstream risk is upstream content, not the corpus itself. ">
-      <td class="name">OSCAR (shuffled)<span class="kind">Web crawl</span></td>
-      <td class="langs hide-sm">150+</td>
-      <td class="lic">CC0 on the cleaned corpus</td>
-      <td class="tier"><span class="tier-chip t1">T1</span></td>
-      <td class="notes hide-sm">Corpus license is CC0; individual source documents may carry their own rights. Downstream risk is upstream content, not the corpus itself.</td>
-      <td class="link"><a href="https://oscar-project.org" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t2" data-searchable="mc4 (african subsets) web crawl 100+ af langs odc-by 1.0 (corpus) open data license with attribution. source web pages retain their own rights; corpus redistribution is permitted. ">
-      <td class="name">mC4 (African subsets)<span class="kind">Web crawl</span></td>
-      <td class="langs hide-sm">100+ AF langs</td>
-      <td class="lic">ODC-BY 1.0 (corpus)</td>
-      <td class="tier"><span class="tier-chip t2">T2</span></td>
-      <td class="notes hide-sm">Open data license with attribution. Source web pages retain their own rights; corpus redistribution is permitted.</td>
-      <td class="link"><a href="https://www.tensorflow.org/datasets/catalog/c4" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t2" data-searchable="masakhaner / masakhaner 2.0 ner annotations 20 af langs cc-by 4.0 community-led, well-documented. a model for license clarity in african nlp. ">
-      <td class="name">MasakhaNER / MasakhaNER 2.0<span class="kind">NER annotations</span></td>
-      <td class="langs hide-sm">20 AF langs</td>
-      <td class="lic">CC-BY 4.0</td>
-      <td class="tier"><span class="tier-chip t2">T2</span></td>
-      <td class="notes hide-sm">Community-led, well-documented. A model for license clarity in African NLP.</td>
-      <td class="link"><a href="https://github.com/masakhane-io/masakhane-ner" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t4a" data-searchable="mafand-mt mt parallel 16 af langs cc-by-nc 4.0 non-commercial restriction propagates to any dataset built from it. cannot be combined with cc-by-sa sources. ">
-      <td class="name">MAFAND-MT<span class="kind">MT parallel</span></td>
-      <td class="langs hide-sm">16 AF langs</td>
-      <td class="lic">CC-BY-NC 4.0</td>
-      <td class="tier"><span class="tier-chip t4a">T4a</span></td>
-      <td class="notes hide-sm">Non-commercial restriction propagates to any dataset built from it. Cannot be combined with CC-BY-SA sources.</td>
-      <td class="link"><a href="https://github.com/masakhane-io/lafand-mt" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t3" data-searchable="nllb seed / mined mt parallel 200+ (mined) cc-by-sa 4.0 (seed) / cc-by-nc 4.0 (mined) seed and mined partitions have different licenses; they cannot be combined without care. the mined partition is t4a. ">
-      <td class="name">NLLB Seed / Mined<span class="kind">MT parallel</span></td>
-      <td class="langs hide-sm">200+ (mined)</td>
-      <td class="lic">CC-BY-SA 4.0 (seed) / CC-BY-NC 4.0 (mined)</td>
-      <td class="tier"><span class="tier-chip t3">T3</span></td>
-      <td class="notes hide-sm">Seed and mined partitions have different licenses; they cannot be combined without care. The mined partition is T4a.</td>
-      <td class="link"><a href="https://github.com/facebookresearch/fairseq/tree/nllb" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t5" data-searchable="jw300 parallel (religious) 300+ incl. many af formerly released as &quot;open&quot; case a (paper). opus removed the corpus following a cipit nairobi audit confirming the violation. downstream models may still carry contaminated provenance. in breach of source terms of service">
-      <td class="name">JW300<span class="kind">Parallel (religious)</span></td>
-      <td class="langs hide-sm">300+ incl. many AF</td>
-      <td class="lic">Formerly released as "open"<span class="mis">⚠ In breach of source Terms of Service</span></td>
-      <td class="tier"><span class="tier-chip t5">T5</span></td>
-      <td class="notes hide-sm">Case A (paper). OPUS removed the corpus following a CIPIT Nairobi audit confirming the violation. Downstream models may still carry contaminated provenance.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t4b" data-searchable="waxal speech lingala, hausa, igbo, yoruba, makerere-sourced, +others declared: cc-by 4.0 case b (paper). per-provider terms include share-alike and non-commercial clauses not reflected in the uniform cc-by label. contradicts per-provider terms">
-      <td class="name">WAXAL<span class="kind">Speech</span></td>
-      <td class="langs hide-sm">Lingala, Hausa, Igbo, Yoruba, Makerere-sourced, +others</td>
-      <td class="lic">Declared: CC-BY 4.0<span class="mis">⚠ Contradicts per-provider terms</span></td>
-      <td class="tier"><span class="tier-chip t4b">T4b</span></td>
-      <td class="notes hide-sm">Case B (paper). Per-provider terms include share-alike and non-commercial clauses not reflected in the uniform CC-BY label.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t4b" data-searchable="tanzil quran translations 40+ (incl. af) declared: cc-by 3.0 case c (paper). hidden noderivs clause on the tanzil license page, not represented in aggregator metadata. license page explicitly prohibits modification">
-      <td class="name">Tanzil<span class="kind">Quran translations</span></td>
-      <td class="langs hide-sm">40+ (incl. AF)</td>
-      <td class="lic">Declared: CC-BY 3.0<span class="mis">⚠ License page explicitly prohibits modification</span></td>
-      <td class="tier"><span class="tier-chip t4b">T4b</span></td>
-      <td class="notes hide-sm">Case C (paper). Hidden NoDerivs clause on the Tanzil license page, not represented in aggregator metadata.</td>
-      <td class="link"><a href="https://tanzil.net/trans/" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t5" data-searchable="congolese radio corpus speech (youtube-referenced) lingala, kituba, swahili non-redistributable (link-only) case d (paper). 405 youtube ids referenced; 402 no longer accessible in a feb 2026 audit. reproducible portion ~14.4 hours versus hundreds originally claimed. ">
-      <td class="name">Congolese Radio Corpus<span class="kind">Speech (YouTube-referenced)</span></td>
-      <td class="langs hide-sm">Lingala, Kituba, Swahili</td>
-      <td class="lic">Non-redistributable (link-only)</td>
-      <td class="tier"><span class="tier-chip t5">T5</span></td>
-      <td class="notes hide-sm">Case D (paper). 405 YouTube IDs referenced; 402 no longer accessible in a Feb 2026 audit. Reproducible portion ~14.4 hours versus hundreds originally claimed.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t4a" data-searchable="feriji (27group) zarma parallel zarma (dje) cc-by-nc 4.0 a principal zarma resource. nc clause blocks combination with wikipedia (t3) in any published dataset. ">
-      <td class="name">Feriji (27Group)<span class="kind">Zarma parallel</span></td>
-      <td class="langs hide-sm">Zarma (dje)</td>
-      <td class="lic">CC-BY-NC 4.0</td>
-      <td class="tier"><span class="tier-chip t4a">T4a</span></td>
-      <td class="notes hide-sm">A principal Zarma resource. NC clause blocks combination with Wikipedia (T3) in any published dataset.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t5" data-searchable="opus · opensubtitles parallel subtitles 60+ subtitle-source terms subtitle sources typically prohibit redistribution. commonly used in nlp; rarely cited with its actual license status. ">
-      <td class="name">OPUS · OpenSubtitles<span class="kind">Parallel subtitles</span></td>
-      <td class="langs hide-sm">60+</td>
-      <td class="lic">Subtitle-source terms</td>
-      <td class="tier"><span class="tier-chip t5">T5</span></td>
-      <td class="notes hide-sm">Subtitle sources typically prohibit redistribution. Commonly used in NLP; rarely cited with its actual license status.</td>
-      <td class="link"><a href="https://opus.nlpl.eu" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t2" data-searchable="opus · gnome / kde / ubuntu localization parallel 100+ project-specific (often gpl / lgpl / cc-by) often aggregated as &quot;open&quot;; in practice each project's terms must be honored. attribution and upstream notice required. ">
-      <td class="name">OPUS · GNOME / KDE / Ubuntu<span class="kind">Localization parallel</span></td>
-      <td class="langs hide-sm">100+</td>
-      <td class="lic">Project-specific (often GPL / LGPL / CC-BY)</td>
-      <td class="tier"><span class="tier-chip t2">T2</span></td>
-      <td class="notes hide-sm">Often aggregated as "open"; in practice each project's terms must be honored. Attribution and upstream notice required.</td>
-      <td class="link"><a href="https://opus.nlpl.eu" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t4b" data-searchable="ted talks (wit3) parallel transcripts 100+ cc-by-nc-nd 4.0 noderivs clause makes wit3 unusable as a source for published annotation datasets or fine-tuning sets. ">
-      <td class="name">TED Talks (WIT3)<span class="kind">Parallel transcripts</span></td>
-      <td class="langs hide-sm">100+</td>
-      <td class="lic">CC-BY-NC-ND 4.0</td>
-      <td class="tier"><span class="tier-chip t4b">T4b</span></td>
-      <td class="notes hide-sm">NoDerivs clause makes WIT3 unusable as a source for published annotation datasets or fine-tuning sets.</td>
-      <td class="link"><a href="https://wit3.fbk.eu" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t1" data-searchable="europarl parallel (eu proceedings) 21 eu no claim / public-interest reuse commonly treated as public-domain-equivalent. not african-language, included for methodology comparison. ">
-      <td class="name">Europarl<span class="kind">Parallel (EU proceedings)</span></td>
-      <td class="langs hide-sm">21 EU</td>
-      <td class="lic">No claim / public-interest reuse</td>
-      <td class="tier"><span class="tier-chip t1">T1</span></td>
-      <td class="notes hide-sm">Commonly treated as public-domain-equivalent. Not African-language, included for methodology comparison.</td>
-      <td class="link"><a href="https://www.statmt.org/europarl/" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t4a" data-searchable="wolof · lafand / ugnet mt parallel wolof (wol) cc-by-nc 4.0 same nc propagation as mafand. practitioners often overlook the downstream effect on dataset licensing. ">
-      <td class="name">Wolof · Lafand / UGnet<span class="kind">MT parallel</span></td>
-      <td class="langs hide-sm">Wolof (wol)</td>
-      <td class="lic">CC-BY-NC 4.0</td>
-      <td class="tier"><span class="tier-chip t4a">T4a</span></td>
-      <td class="notes hide-sm">Same NC propagation as MAFAND. Practitioners often overlook the downstream effect on dataset licensing.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t4a" data-searchable="alffa (african llw) speech swahili, amharic, wolof, hausa mixed per-language per-language terms vary; several partitions are nc. aggregate use requires per-partition review. ">
-      <td class="name">ALFFA (African LLW)<span class="kind">Speech</span></td>
-      <td class="langs hide-sm">Swahili, Amharic, Wolof, Hausa</td>
-      <td class="lic">Mixed per-language</td>
-      <td class="tier"><span class="tier-chip t4a">T4a</span></td>
-      <td class="notes hide-sm">Per-language terms vary; several partitions are NC. Aggregate use requires per-partition review.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t2" data-searchable="lelapa ai inkuba / vulavula mt / speech zulu, xhosa, sotho, swahili, etc. cc-by 4.0 (parts) / proprietary terms (parts) open partitions are cleanly licensed; proprietary partitions require permission. strong documentation overall. ">
-      <td class="name">Lelapa AI Inkuba / Vulavula<span class="kind">MT / speech</span></td>
-      <td class="langs hide-sm">Zulu, Xhosa, Sotho, Swahili, etc.</td>
-      <td class="lic">CC-BY 4.0 (parts) / Proprietary terms (parts)</td>
-      <td class="tier"><span class="tier-chip t2">T2</span></td>
-      <td class="notes hide-sm">Open partitions are cleanly licensed; proprietary partitions require permission. Strong documentation overall.</td>
-      <td class="link"><a href="https://lelapa.ai" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t3" data-searchable="kongo wikipedia (kgwiki) encyclopedic text actually kituba (ktu/mkw) cc-by-sa 4.0 notable finding: content under the iso code kg is in fact written in kituba. 1,200+ articles frequently misattributed by researchers. ">
-      <td class="name">Kongo Wikipedia (kgwiki)<span class="kind">Encyclopedic text</span></td>
-      <td class="langs hide-sm">Actually Kituba (ktu/mkw)</td>
-      <td class="lic">CC-BY-SA 4.0</td>
-      <td class="tier"><span class="tier-chip t3">T3</span></td>
-      <td class="notes hide-sm">Notable finding: content under the ISO code kg is in fact written in Kituba. 1,200+ articles frequently misattributed by researchers.</td>
-      <td class="link"><a href="https://kg.wikipedia.org" target="_blank" rel="noopener">visit ↗</a></td>
-    </tr>
-<tr data-tier="t5" data-searchable="openai whisper training data (african languages) speech (unpublished) undisclosed not released underlying training data not available for audit. included for completeness of the provenance landscape; not a usable source. ">
-      <td class="name">OpenAI Whisper training data (African languages)<span class="kind">Speech (unpublished)</span></td>
-      <td class="langs hide-sm">Undisclosed</td>
-      <td class="lic">Not released</td>
-      <td class="tier"><span class="tier-chip t5">T5</span></td>
-      <td class="notes hide-sm">Underlying training data not available for audit. Included for completeness of the provenance landscape; not a usable source.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t4b" data-searchable="quran translations (non-tanzil mirrors) religious parallel 40+ various; often nd by convention mirrors routinely carry implicit noderivs conventions even when cc labels suggest otherwise. verify against primary source. ">
-      <td class="name">Quran translations (non-Tanzil mirrors)<span class="kind">Religious parallel</span></td>
-      <td class="langs hide-sm">40+</td>
-      <td class="lic">Various; often ND by convention</td>
-      <td class="tier"><span class="tier-chip t4b">T4b</span></td>
-      <td class="notes hide-sm">Mirrors routinely carry implicit NoDerivs conventions even when CC labels suggest otherwise. Verify against primary source.</td>
-      <td class="link">—</td>
-    </tr>
-<tr data-tier="t5" data-searchable="isizulu / isixhosa news scrapes (ad-hoc) web scrapes zulu, xhosa publisher tos (generally restrictive) a recurring pattern: news scrapes treated as &quot;fair use&quot; for research, but redistribution terms are rarely actually compatible. ">
-      <td class="name">IsiZulu / IsiXhosa news scrapes (ad-hoc)<span class="kind">Web scrapes</span></td>
-      <td class="langs hide-sm">Zulu, Xhosa</td>
-      <td class="lic">Publisher ToS (generally restrictive)</td>
-      <td class="tier"><span class="tier-chip t5">T5</span></td>
-      <td class="notes hide-sm">A recurring pattern: news scrapes treated as "fair use" for research, but redistribution terms are rarely actually compatible.</td>
-      <td class="link">—</td>
-    </tr>
-      </tbody>
-    </table>
+  <ul class="results" id="results">
+<li data-id="afritatoeba" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="" data-records="12545171" data-name="afritatoeba" data-hay="afritatoeba cc by 2.0   parallel   permissive"><div><h3 class="r-name"><a href="https://tatoeba.org" target="_blank" rel="noopener">AfriTatoeba</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">8198 languages · 12 545 171 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 2.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="nllb" data-tier="t3" data-basis="audited" data-mod="parallel" data-langs="bam ful hau kin lin lug mlg nso nya orm" data-records="10902949" data-name="nllb" data-hay="nllb cc by-sa 4.0 (collection) mt parallel bam ful hau kin lin lug mlg nso nya orm bambara fula hausa kinyarwanda lingala luganda malagasy northern sotho chichewa oromo bamanankan fulfulde pulaar fulani  ikinyarwanda   malgache sepedi chewa nyanja afaan oromoo 200+ (mined) parallel seed and mined partitions have different licenses; they cannot be combined without care. the mined partition is t4a.  share-alike"><div><h3 class="r-name"><a href="https://github.com/facebookresearch/flores" target="_blank" rel="noopener">NLLB</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Bambara, Fula, Hausa, Kinyarwanda, Lingala, Luganda, Malagasy, Northern Sotho, Chichewa, Oromo · 23 languages in total · 10 902 949 records</p><p class="r-note">Seed and mined partitions have different licenses; they cannot be combined without care. The mined partition is T4a.</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0 (collection)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="wiktionary" data-tier="t3" data-basis="declared" data-mod="lexical" data-langs="afr amh hau ibo kin lin mlg som swa" data-records="5642510" data-name="wiktionary" data-hay="wiktionary cc by-sa 3.0  afr amh hau ibo kin lin mlg som swa afrikaans amharic hausa igbo kinyarwanda lingala malagasy somali swahili  amarinya  ibo ikinyarwanda  malgache  kiswahili lexical   share-alike"><div><h3 class="r-name"><a href="https://wiktionary.org" target="_blank" rel="noopener">Wiktionary</a></h3><div class="tags"><span class="tag">lexical</span></div><p class="r-langs">Afrikaans, Amharic, Hausa, Igbo, Kinyarwanda, Lingala, Malagasy, Somali, Swahili · 5 642 510 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 3.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="afritatoeba_pivot" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="afr amh bam ber ewe hau ibo kab kin lin" data-records="3688970" data-name="afritatoeba pivot pairs" data-hay="afritatoeba pivot pairs cc by 2.0  afr amh bam ber ewe hau ibo kab kin lin afrikaans amharic bambara berber ewe hausa igbo kabyle kinyarwanda lingala  amarinya bamanankan    ibo  ikinyarwanda parallel   permissive"><div><h3 class="r-name"><a href="https://tatoeba.org" target="_blank" rel="noopener">AfriTatoeba pivot pairs</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Afrikaans, Amharic, Bambara, Berber, Ewe, Hausa, Igbo, Kabyle, Kinyarwanda, Lingala · 10444 languages in total · 3 688 970 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 2.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="sadilar" data-tier="t2" data-basis="declared" data-mod="parallel text" data-langs="afr nbl nso sot ssw tsn tso ven xho zul" data-records="2993125" data-name="sadilar autshumato" data-hay="sadilar autshumato cc by 4.0  afr nbl nso sot ssw tsn tso ven xho zul afrikaans south ndebele northern sotho southern sotho swazi tswana tsonga venda xhosa zulu   sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu parallel text   permissive"><div><h3 class="r-name"><a href="https://repo.sadilar.org" target="_blank" rel="noopener">SADiLaR Autshumato</a></h3><div class="tags"><span class="tag">parallel</span><span class="tag">text</span></div><p class="r-langs">Afrikaans, South Ndebele, Northern Sotho, Southern Sotho, Swazi, Tswana, Tsonga, Venda, Xhosa, Zulu · 2 993 125 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="commonvoice_text" data-tier="t1" data-basis="audited" data-mod="text" data-langs="afr dyu hau ibo kab kin lug nso swa" data-records="1983479" data-name="common voice (sentences)" data-hay="common voice (sentences) cc0-1.0 speech afr dyu hau ibo kab kin lug nso swa afrikaans dyula hausa igbo kabyle kinyarwanda luganda northern sotho swahili    ibo  ikinyarwanda  sepedi kiswahili 100+ (incl. kinyarwanda, luganda, hausa) text public-domain dedication with community consent. one of the cleanest sources for african-language asr.  public"><div><h3 class="r-name"><a href="https://commonvoice.mozilla.org" target="_blank" rel="noopener">Common Voice (sentences)</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans, Dyula, Hausa, Igbo, Kabyle, Kinyarwanda, Luganda, Northern Sotho, Swahili · 15 languages in total · 1 983 479 records</p><p class="r-note">Public-domain dedication with community consent. One of the cleanest sources for African-language ASR.</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">CC0-1.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="autshumato_mono" data-tier="t2" data-basis="declared" data-mod="text" data-langs="nbl nso sot ssw tsn tso ven xho zul" data-records="1587113" data-name="sadilar autshumato monolingual" data-hay="sadilar autshumato monolingual cc by 4.0  nbl nso sot ssw tsn tso ven xho zul south ndebele northern sotho southern sotho swazi tswana tsonga venda xhosa zulu  sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu text   permissive"><div><h3 class="r-name"><a href="https://repo.sadilar.org" target="_blank" rel="noopener">SADiLaR Autshumato Monolingual</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">South Ndebele, Northern Sotho, Southern Sotho, Swazi, Tswana, Tsonga, Venda, Xhosa, Zulu · 1 587 113 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="hf_parallel" data-tier="tu" data-basis="declared" data-mod="parallel" data-langs="dje ktu kwy lua mos" data-records="1026112" data-name="hf parallel" data-hay="hf parallel mixed (collection)  dje ktu kwy lua mos zarma kituba kikongo tshiluba moore parallel   unverified"><div><h3 class="r-name">HF Parallel</h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Zarma, Kituba, Kikongo, Tshiluba, Mooré · 7 languages in total · 1 026 112 records</p></div><div class="r-side"><span class="tier-chip tu" title="Unverified">T?</span> <span class="r-lic">Unverified</span><div class="r-lic">mixed (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="afrivoices" data-tier="t2" data-basis="declared" data-mod="speech" data-langs="fuf lin mlg sna som wol afr" data-records="969607" data-name="afrivoices" data-hay="afrivoices cc by 4.0  fuf lin mlg sna som wol afr fula lingala malagasy shona somali wolof afrikaans fulfulde pulaar fulani  malgache chishona speech   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/DigitalUmuganda/AfriVoice" target="_blank" rel="noopener">AfriVoices</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Fula, Lingala, Malagasy, Shona, Somali, Wolof, Afrikaans · 14 languages in total · 969 607 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="gnome" data-tier="t3" data-basis="declared" data-mod="parallel" data-langs="afr amh bem hau ibo kin lug mlg nbl" data-records="889039" data-name="gnome i18n" data-hay="gnome i18n cc by-sa 3.0  afr amh bem hau ibo kin lug mlg nbl afrikaans amharic bemba hausa igbo kinyarwanda luganda malagasy south ndebele  amarinya   ibo ikinyarwanda  malgache parallel   share-alike"><div><h3 class="r-name"><a href="https://l10n.gnome.org" target="_blank" rel="noopener">GNOME i18n</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Afrikaans, Amharic, Bemba, Hausa, Igbo, Kinyarwanda, Luganda, Malagasy, South Ndebele · 17 languages in total · 889 039 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 3.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="wura" data-tier="t2" data-basis="declared" data-mod="text" data-langs="afr amh hau ibo kin mlg nya orm sna" data-records="730308" data-name="wura web corpus" data-hay="wura web corpus apache-2.0 (collection)  afr amh hau ibo kin mlg nya orm sna afrikaans amharic hausa igbo kinyarwanda malagasy chichewa oromo shona  amarinya  ibo ikinyarwanda malgache chewa nyanja afaan oromoo chishona text   permissive"><div><h3 class="r-name"><a href="https://github.com/castorini/wura" target="_blank" rel="noopener">WURA Web Corpus</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans, Amharic, Hausa, Igbo, Kinyarwanda, Malagasy, Chichewa, Oromo, Shona · 17 languages in total · 730 308 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">Apache-2.0 (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="bible_hf" data-tier="t3" data-basis="declared" data-mod="parallel" data-langs="ewe gaz hau" data-records="700682" data-name="ebible / biblenlp" data-hay="ebible / biblenlp pd / cc by-sa 4.0  ewe gaz hau ewe oromo hausa  afaan oromoo parallel   share-alike"><div><h3 class="r-name"><a href="https://github.com/christos-c/bible-corpus" target="_blank" rel="noopener">eBible / BibleNLP</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Ewe, Oromo, Hausa · 39 languages in total · 700 682 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">PD / CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="wikipedia" data-tier="t3" data-basis="audited" data-mod="text" data-langs="afr amh bam ewe ful fon hau ibo" data-records="587518" data-name="wikipedia" data-hay="wikipedia cc by-sa 4.0 encyclopedic text afr amh bam ewe ful fon hau ibo afrikaans amharic bambara ewe fula fon hausa igbo  amarinya bamanankan  fulfulde pulaar fulani   ibo 80+ af langs text share-alike propagates through any derivative. cannot be combined with nc sources in a single released dataset.  share-alike"><div><h3 class="r-name"><a href="https://wikipedia.org" target="_blank" rel="noopener">Wikipedia</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans, Amharic, Bambara, Ewe, Fula, Fon, Hausa, Igbo · 42 languages in total · 587 518 records</p><p class="r-note">Share-alike propagates through any derivative. Cannot be combined with NC sources in a single released dataset.</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="leipzig" data-tier="t2" data-basis="declared" data-mod="text" data-langs="hau ibo mkw swa wol" data-records="493191" data-name="leipzig corpora" data-hay="leipzig corpora cc by (collection)  hau ibo mkw swa wol hausa igbo kituba swahili wolof  ibo  kiswahili text   permissive"><div><h3 class="r-name"><a href="https://wortschatz.uni-leipzig.de" target="_blank" rel="noopener">Leipzig Corpora</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Hausa, Igbo, Kituba, Swahili, Wolof · 493 191 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="globalvoices" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="amh mlg swa yor" data-records="452303" data-name="global voices" data-hay="global voices cc by 4.0  amh mlg swa yor amharic malagasy swahili yoruba amarinya malgache kiswahili yoruba parallel   permissive"><div><h3 class="r-name"><a href="https://globalvoices.org" target="_blank" rel="noopener">Global Voices</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Amharic, Malagasy, Swahili, Yoruba · 452 303 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="pmg_hansard" data-tier="t2" data-basis="declared" data-mod="text" data-langs="afr" data-records="398847" data-name="sa parliament hansard (pmg)" data-hay="sa parliament hansard (pmg) cc by 4.0  afr afrikaans text   permissive"><div><h3 class="r-name"><a href="https://api.pmg.org.za" target="_blank" rel="noopener">SA Parliament Hansard (PMG)</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 398 847 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="mot_voa" data-tier="t2" data-basis="declared" data-mod="text" data-langs="amh bam hau kin lin orm sna som swa" data-records="378730" data-name="mot / voa news" data-hay="mot / voa news cc by 4.0  amh bam hau kin lin orm sna som swa amharic bambara hausa kinyarwanda lingala oromo shona somali swahili amarinya bamanankan  ikinyarwanda  afaan oromoo chishona  kiswahili text   permissive"><div><h3 class="r-name"><a href="https://github.com/bltlab/mot" target="_blank" rel="noopener">MOT / VOA News</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Amharic, Bambara, Hausa, Kinyarwanda, Lingala, Oromo, Shona, Somali, Swahili · 11 languages in total · 378 730 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="waxal_transcripts" data-tier="t4b" data-basis="audited" data-mod="speech" data-langs="ach aka amh ful lin lug mlg nyn" data-records="366567" data-name="waxal" data-hay="waxal cc by 4.0 speech ach aka amh ful lin lug mlg nyn acholi akan amharic fula lingala luganda malagasy runyankole   amarinya fulfulde pulaar fulani   malgache  lingala, hausa, igbo, yoruba, makerere-sourced, +others speech case b (paper). per-provider terms include share-alike and non-commercial clauses not reflected in the uniform cc-by label. contradicts per-provider terms no derivatives"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/peureu/WAXAL" target="_blank" rel="noopener">WAXAL</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Acholi, Akan, Amharic, Fula, Lingala, Luganda, Malagasy, Runyankole · 16 languages in total · 366 567 records</p><p class="r-warn">⚠ Contradicts per-provider terms</p><p class="r-note">Case B (paper). Per-provider terms include share-alike and non-commercial clauses not reflected in the uniform CC-BY label.</p></div><div class="r-side"><span class="tier-chip t4b" title="No derivatives">T4b</span> <span class="r-lic">No derivatives</span><div class="r-lic">CC BY 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="wikimatrix" data-tier="t3" data-basis="declared" data-mod="parallel" data-langs="mlg swa" data-records="265964" data-name="wikimatrix" data-hay="wikimatrix cc by-sa (collection)  mlg swa malagasy swahili malgache kiswahili parallel   share-alike"><div><h3 class="r-name"><a href="https://github.com/facebookresearch/LASER/tree/main/tasks/WikiMatrix" target="_blank" rel="noopener">WikiMatrix</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Malagasy, Swahili · 265 964 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="govza_cabinet" data-tier="t2" data-basis="declared" data-mod="text" data-langs="afr nbl nso sot ssw tsn tso ven xho zul" data-records="187855" data-name="sa cabinet statements" data-hay="sa cabinet statements cc by 4.0  afr nbl nso sot ssw tsn tso ven xho zul afrikaans south ndebele northern sotho southern sotho swazi tswana tsonga venda xhosa zulu   sepedi sesotho siswati setswana xitsonga tshivenda isixhosa isizulu text   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/dsfsi/govza-sa-cabinet-statements-sentence-aligned" target="_blank" rel="noopener">SA Cabinet Statements</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans, South Ndebele, Northern Sotho, Southern Sotho, Swazi, Tswana, Tsonga, Venda, Xhosa, Zulu · 187 855 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="rwanda_gazette" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="kin" data-records="168921" data-name="rwanda official gazette" data-hay="rwanda official gazette cc by 4.0  kin kinyarwanda ikinyarwanda parallel   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/DigitalUmuganda/NMT_Rwandan-Gazette_parallel_data_en_kin" target="_blank" rel="noopener">Rwanda Official Gazette</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Kinyarwanda · 168 921 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="salt" data-tier="t2" data-basis="declared" data-mod="parallel speech" data-langs="ach lgg lug nyn teo" data-records="148023" data-name="sunbird salt" data-hay="sunbird salt apache-2.0  ach lgg lug nyn teo acholi lugbara luganda runyankole ateso parallel speech   permissive"><div><h3 class="r-name"><a href="https://github.com/SunbirdAI/salt" target="_blank" rel="noopener">Sunbird SALT</a></h3><div class="tags"><span class="tag">parallel</span><span class="tag">speech</span></div><p class="r-langs">Acholi, Lugbara, Luganda, Runyankole, Ateso · 6 languages in total · 148 023 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">Apache-2.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="masakhaner2" data-tier="t2" data-basis="audited" data-mod="annotation" data-langs="bam bbj ewe fon hau ibo kin lug luo mos" data-records="144618" data-name="masakhaner 2.0" data-hay="masakhaner 2.0 cc by 4.0 (annotation) ner annotations bam bbj ewe fon hau ibo kin lug luo mos bambara ghomala&#x27; ewe fon hausa igbo kinyarwanda luganda luo moore bamanankan     ibo ikinyarwanda    20 af langs annotation community-led, well-documented. a model for license clarity in african nlp.  permissive"><div><h3 class="r-name"><a href="https://github.com/masakhane-io/masakhane-ner" target="_blank" rel="noopener">MasakhaNER 2.0</a></h3><div class="tags"><span class="tag">annotation</span></div><p class="r-langs">Bambara, Ghomálá&#x27;, Ewe, Fon, Hausa, Igbo, Kinyarwanda, Luganda, Luo, Mooré · 19 languages in total · 144 618 records</p><p class="r-note">Community-led, well-documented. A model for license clarity in African NLP.</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0 (annotation)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="kallaama" data-tier="t2" data-basis="declared" data-mod="speech" data-langs="fuf wol" data-records="89824" data-name="kallaama" data-hay="kallaama cc by 4.0  fuf wol fula wolof fulfulde pulaar fulani speech   permissive"><div><h3 class="r-name"><a href="https://github.com/gauthelo/kallaama-speech-dataset" target="_blank" rel="noopener">KALLAAMA</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Fula, Wolof · 89 824 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="supplementary" data-tier="t3" data-basis="declared" data-mod="benchmark" data-langs="afr" data-records="86695" data-name="supplementary (sib-200 / belebele / afrixnli)" data-hay="supplementary (sib-200 / belebele / afrixnli) cc by-sa 4.0  afr afrikaans benchmark   share-alike"><div><h3 class="r-name"><a href="https://github.com/masakhane-io" target="_blank" rel="noopener">Supplementary (SIB-200 / Belebele / AfriXNLI)</a></h3><div class="tags"><span class="tag">benchmark</span></div><p class="r-langs">Afrikaans · 99 languages in total · 86 695 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="masakhane_small" data-tier="t3" data-basis="declared" data-mod="benchmark parallel" data-langs="afr" data-records="83688" data-name="masakhane small datasets (ntrex + afriadr)" data-hay="masakhane small datasets (ntrex + afriadr) cc by-sa 4.0 / apache-2.0  afr afrikaans benchmark parallel   share-alike"><div><h3 class="r-name"><a href="https://huggingface.co/masakhane" target="_blank" rel="noopener">Masakhane small datasets (NTREX + AfriADR)</a></h3><div class="tags"><span class="tag">benchmark</span><span class="tag">parallel</span></div><p class="r-langs">Afrikaans · 29 languages in total · 83 688 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0 / Apache-2.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="nchlt" data-tier="t2" data-basis="declared" data-mod="text" data-langs="afr" data-records="80460" data-name="nchlt sa text corpus" data-hay="nchlt sa text corpus cc by 2.5 za  afr afrikaans text   permissive"><div><h3 class="r-name"><a href="https://repo.sadilar.org/handle/20.500.12185/7" target="_blank" rel="noopener">NCHLT SA Text Corpus</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 80 460 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 2.5 ZA<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="kenyan_lrl" data-tier="t2" data-basis="declared" data-mod="text" data-langs="dav kln luo" data-records="78080" data-name="kenyan lrl" data-hay="kenyan lrl cc by 4.0  dav kln luo taita kalenjin luo text   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/Sunbird/kenyan-lrl" target="_blank" rel="noopener">Kenyan LRL</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Taita, Kalenjin, Luo · 78 080 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="fleurs_transcripts" data-tier="t2" data-basis="declared" data-mod="speech" data-langs="afr amh ful hau ibo lug luo nso nya" data-records="64920" data-name="fleurs" data-hay="fleurs cc by 4.0  afr amh ful hau ibo lug luo nso nya afrikaans amharic fula hausa igbo luganda luo northern sotho chichewa  amarinya fulfulde pulaar fulani  ibo   sepedi chewa nyanja speech   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/google/fleurs" target="_blank" rel="noopener">FLEURS</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Afrikaans, Amharic, Fula, Hausa, Igbo, Luganda, Luo, Northern Sotho, Chichewa · 18 languages in total · 64 920 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="naijasenti" data-tier="t5" data-basis="declared" data-mod="annotation" data-langs="hau ibo pcm yor" data-records="63550" data-name="naijasenti" data-hay="naijasenti restricted (twitter)  hau ibo pcm yor hausa igbo nigerian pidgin yoruba  ibo  yoruba annotation   prohibited"><div><h3 class="r-name">NaijaSenti</h3><div class="tags"><span class="tag">annotation</span></div><p class="r-langs">Hausa, Igbo, Nigerian Pidgin, Yoruba · 63 550 records</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Restricted (Twitter)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="ebible_additions" data-tier="t3" data-basis="declared" data-mod="parallel" data-langs="orm" data-records="62703" data-name="ebible additions (gur/isn/kiz/orm)" data-hay="ebible additions (gur/isn/kiz/orm) pd / cc by-sa 4.0  orm oromo afaan oromoo parallel   share-alike"><div><h3 class="r-name"><a href="https://github.com/BibleNLP/ebible" target="_blank" rel="noopener">eBible additions (gur/isn/kiz/orm)</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Oromo · 4 languages in total · 62 703 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">PD / CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="digitalumuganda_kin" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="kin" data-records="44491" data-name="digitalumuganda kinyarwanda mt" data-hay="digitalumuganda kinyarwanda mt cc by 4.0  kin kinyarwanda ikinyarwanda parallel   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/DigitalUmuganda/kinyarwanda-english-machine-translation-dataset" target="_blank" rel="noopener">DigitalUmuganda Kinyarwanda MT</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Kinyarwanda · 44 491 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="flores200" data-tier="t3" data-basis="audited" data-mod="benchmark parallel" data-langs="afr aka amh bem ewe fon fuv gaz hau" data-records="36432" data-name="flores-200" data-hay="flores-200 cc by-sa 4.0 parallel benchmark afr aka amh bem ewe fon fuv gaz hau afrikaans akan amharic bemba ewe fon fulfulde oromo hausa   amarinya    fula fulani afaan oromoo  200 (incl. 40+ af) benchmark parallel permissive for benchmarking; viral for derivatives. widely treated as permissive in practice.  share-alike"><div><h3 class="r-name"><a href="https://github.com/facebookresearch/flores" target="_blank" rel="noopener">FLORES-200</a></h3><div class="tags"><span class="tag">benchmark</span><span class="tag">parallel</span></div><p class="r-langs">Afrikaans, Akan, Amharic, Bemba, Ewe, Fon, Fulfulde, Oromo, Hausa · 36 languages in total · 36 432 records</p><p class="r-note">Permissive for benchmarking; viral for derivatives. Widely treated as permissive in practice.</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="tico19" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="amh fuv hau kin lin lug orm som swa" data-records="34712" data-name="tico-19" data-hay="tico-19 cc by 4.0  amh fuv hau kin lin lug orm som swa amharic fulfulde hausa kinyarwanda lingala luganda oromo somali swahili amarinya fula fulani  ikinyarwanda   afaan oromoo  kiswahili parallel   permissive"><div><h3 class="r-name"><a href="https://tico-19.github.io" target="_blank" rel="noopener">TICO-19</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Amharic, Fulfulde, Hausa, Kinyarwanda, Lingala, Luganda, Oromo, Somali, Swahili · 13 languages in total · 34 712 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="irokobench" data-tier="t3" data-basis="declared" data-mod="benchmark" data-langs="amh ewe hau ibo kin lin lug sna swa twi" data-records="31337" data-name="irokobench" data-hay="irokobench cc by-sa 4.0  amh ewe hau ibo kin lin lug sna swa twi amharic ewe hausa igbo kinyarwanda lingala luganda shona swahili twi amarinya   ibo ikinyarwanda   chishona kiswahili benchmark   share-alike"><div><h3 class="r-name"><a href="https://github.com/masakhane-io/irokobench" target="_blank" rel="noopener">IrokoBench</a></h3><div class="tags"><span class="tag">benchmark</span></div><p class="r-langs">Amharic, Ewe, Hausa, Igbo, Kinyarwanda, Lingala, Luganda, Shona, Swahili, Twi · 13 languages in total · 31 337 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="kentrans" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="luo luy" data-records="31187" data-name="kentrans" data-hay="kentrans cc by 4.0  luo luy luo luhya parallel   permissive"><div><h3 class="r-name"><a href="https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NOAT0W" target="_blank" rel="noopener">KenTrans</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Luo, Luhya · 31 187 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="ud_treebanks" data-tier="t3" data-basis="declared" data-mod="annotation" data-langs="afr amh bam hau pcm wol yor" data-records="18268" data-name="universal dependencies (african treebanks)" data-hay="universal dependencies (african treebanks) cc by-sa 4.0  afr amh bam hau pcm wol yor afrikaans amharic bambara hausa nigerian pidgin wolof yoruba  amarinya bamanankan    yoruba annotation   share-alike"><div><h3 class="r-name"><a href="https://universaldependencies.org" target="_blank" rel="noopener">Universal Dependencies (African treebanks)</a></h3><div class="tags"><span class="tag">annotation</span></div><p class="r-langs">Afrikaans, Amharic, Bambara, Hausa, Nigerian Pidgin, Wolof, Yoruba · 8 languages in total · 18 268 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="paracrawl" data-tier="t1" data-basis="declared" data-mod="parallel" data-langs="som" data-records="14879" data-name="paracrawl" data-hay="paracrawl cc0-1.0 (collection)  som somali parallel   public"><div><h3 class="r-name"><a href="https://paracrawl.eu" target="_blank" rel="noopener">ParaCrawl</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Somali · 14 879 records</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">CC0-1.0 (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="africanstorybook" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="afr amh bem" data-records="14204" data-name="african storybook project" data-hay="african storybook project cc by 4.0  afr amh bem afrikaans amharic bemba  amarinya parallel   permissive"><div><h3 class="r-name"><a href="https://www.africanstorybook.org" target="_blank" rel="noopener">African Storybook Project</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Afrikaans, Amharic, Bemba · 75 languages in total · 14 204 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="translatewiki" data-tier="t3" data-basis="declared" data-mod="parallel" data-langs="sot swa xho zul" data-records="10456" data-name="translatewiki" data-hay="translatewiki cc by-sa 3.0  sot swa xho zul southern sotho swahili xhosa zulu sesotho kiswahili isixhosa isizulu parallel   share-alike"><div><h3 class="r-name"><a href="https://translatewiki.net" target="_blank" rel="noopener">TranslateWiki</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Southern Sotho, Swahili, Xhosa, Zulu · 10 456 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 3.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="hornmt" data-tier="t2" data-basis="declared" data-mod="parallel" data-langs="" data-records="10149" data-name="hornmt" data-hay="hornmt cc by 4.0   parallel   permissive"><div><h3 class="r-name"><a href="https://github.com/asmelashteka/HornMT" target="_blank" rel="noopener">HornMT</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">1 languages · 10 149 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="data4good_luganda" data-tier="t1" data-basis="declared" data-mod="text" data-langs="lug" data-records="9801" data-name="data4good luganda" data-hay="data4good luganda cc0-1.0  lug luganda text   public"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/Sunbird/data4good-luganda" target="_blank" rel="noopener">Data4Good Luganda</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Luganda · 9 801 records</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">CC0-1.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="openslr_satts" data-tier="t3" data-basis="declared" data-mod="speech" data-langs="afr sot tsn xho" data-records="8124" data-name="openslr slr32 sa tts" data-hay="openslr slr32 sa tts cc by-sa 4.0  afr sot tsn xho afrikaans southern sotho tswana xhosa  sesotho setswana isixhosa speech   share-alike"><div><h3 class="r-name"><a href="https://www.openslr.org/32/" target="_blank" rel="noopener">OpenSLR SLR32 SA TTS</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Afrikaans, Southern Sotho, Tswana, Xhosa · 8 124 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="udhr" data-tier="t1" data-basis="declared" data-mod="parallel" data-langs="" data-records="6087" data-name="udhr" data-hay="udhr public domain   parallel   public"><div><h3 class="r-name"><a href="https://github.com/unicode-org/udhr" target="_blank" rel="noopener">UDHR</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">1 languages · 6 087 records</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">Public Domain<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="openslr_slr86" data-tier="t3" data-basis="declared" data-mod="speech" data-langs="yor" data-records="3023" data-name="openslr slr86 yoruba tts" data-hay="openslr slr86 yoruba tts cc by-sa 4.0  yor yoruba yoruba speech   share-alike"><div><h3 class="r-name"><a href="https://www.openslr.org/86/" target="_blank" rel="noopener">OpenSLR SLR86 Yoruba TTS</a></h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Yoruba · 3 023 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="kencorpus" data-tier="t2" data-basis="declared" data-mod="text" data-langs="" data-records="2745" data-name="kencorpus" data-hay="kencorpus cc by 4.0   text   permissive"><div><h3 class="r-name"><a href="https://github.com/CENTRE-FOR-SMART-CULTURE/kencorpus" target="_blank" rel="noopener">Kencorpus</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">1 languages · 2 745 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="emakhuwa" data-tier="t3" data-basis="declared" data-mod="benchmark parallel" data-langs="vmw" data-records="2009" data-name="emakhuwa flores+ (liacc)" data-hay="emakhuwa flores+ (liacc) cc by-sa 4.0  vmw emakhuwa benchmark parallel   share-alike"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/LIACC/Emakhuwa-FLORES" target="_blank" rel="noopener">Emakhuwa FLORES+ (LIACC)</a></h3><div class="tags"><span class="tag">benchmark</span><span class="tag">parallel</span></div><p class="r-langs">Emakhuwa · 2 009 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="ynq" data-tier="t2" data-basis="declared" data-mod="benchmark" data-langs="yor" data-records="1073" data-name="y-nq (yoruba q&amp;a)" data-hay="y-nq (yoruba q&amp;a) apache-2.0  yor yoruba yoruba benchmark   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/facebook/Y-NQ" target="_blank" rel="noopener">Y-NQ (Yoruba Q&amp;A)</a></h3><div class="tags"><span class="tag">benchmark</span></div><p class="r-langs">Yoruba · 1 073 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">Apache-2.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="af_wikibooks" data-tier="t3" data-basis="declared" data-mod="text" data-langs="afr" data-records="847" data-name="afrikaans wikibooks" data-hay="afrikaans wikibooks cc by-sa 4.0  afr afrikaans text   share-alike"><div><h3 class="r-name"><a href="https://af.wikibooks.org" target="_blank" rel="noopener">Afrikaans Wikibooks</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 847 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="af_wikiquote" data-tier="t3" data-basis="declared" data-mod="text" data-langs="afr" data-records="729" data-name="afrikaans wikiquote" data-hay="afrikaans wikiquote cc by-sa 4.0  afr afrikaans text   share-alike"><div><h3 class="r-name"><a href="https://af.wikiquote.org" target="_blank" rel="noopener">Afrikaans Wikiquote</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 729 records</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC BY-SA 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="common_corpus" data-tier="tu" data-basis="declared" data-mod="text" data-langs="afr" data-records="422" data-name="common corpus" data-hay="common corpus cc (collection)  afr afrikaans text   unverified"><div><h3 class="r-name">Common Corpus</h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 422 records</p></div><div class="r-side"><span class="tier-chip tu" title="Unverified">T?</span> <span class="r-lic">Unverified</span><div class="r-lic">CC (collection)<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="vukuzenzele" data-tier="t2" data-basis="declared" data-mod="text" data-langs="afr" data-records="182" data-name="vuk&#x27;uzenzele magazine" data-hay="vuk&#x27;uzenzele magazine cc by 4.0  afr afrikaans text   permissive"><div><h3 class="r-name"><a href="https://huggingface.co/datasets/dsfsi/vukuzenzele-monolingual" target="_blank" rel="noopener">Vuk&#x27;uzenzele Magazine</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 182 records</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC BY 4.0<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="wikidata_lexemes_af" data-tier="tu" data-basis="declared" data-mod="lexical" data-langs="afr" data-records="40" data-name="wikidata lexemes (afrikaans)" data-hay="wikidata lexemes (afrikaans) unknown  afr afrikaans lexical   unverified"><div><h3 class="r-name">Wikidata lexemes (Afrikaans)</h3><div class="tags"><span class="tag">lexical</span></div><p class="r-langs">Afrikaans · 40 records</p></div><div class="r-side"><span class="tier-chip tu" title="Unverified">T?</span> <span class="r-lic">Unverified</span><div class="r-lic">unknown<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="sunscholar_af" data-tier="tu" data-basis="declared" data-mod="text" data-langs="afr" data-records="4" data-name="sunscholar (afrikaans)" data-hay="sunscholar (afrikaans) unknown  afr afrikaans text   unverified"><div><h3 class="r-name">SunScholar (Afrikaans)</h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Afrikaans · 4 records</p></div><div class="r-side"><span class="tier-chip tu" title="Unverified">T?</span> <span class="r-lic">Unverified</span><div class="r-lic">unknown<span class="basis">from the declared licence, not audited</span></div></div></li>
+<li data-id="alffa-african-llw" data-tier="t4a" data-basis="audited" data-mod="speech" data-langs="" data-records="0" data-name="alffa (african llw)" data-hay="alffa (african llw) mixed per-language speech swahili, amharic, wolof, hausa speech per-language terms vary; several partitions are nc. aggregate use requires per-partition review.  non-commercial"><div><h3 class="r-name">ALFFA (African LLW)</h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Swahili, Amharic, Wolof, Hausa · record count not given</p><p class="r-note">Per-language terms vary; several partitions are NC. Aggregate use requires per-partition review.</p></div><div class="r-side"><span class="tier-chip t4a" title="Non-commercial">T4a</span> <span class="r-lic">Non-commercial</span><div class="r-lic">Mixed per-language<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="congolese-radio-corpus" data-tier="t5" data-basis="audited" data-mod="speech" data-langs="" data-records="0" data-name="congolese radio corpus" data-hay="congolese radio corpus non-redistributable (link-only) speech (youtube-referenced) lingala, kituba, swahili speech case d (paper). 405 youtube ids referenced; 402 no longer accessible in a feb 2026 audit. reproducible portion ~14.4 hours versus hundreds originally claimed.  prohibited"><div><h3 class="r-name">Congolese Radio Corpus</h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Lingala, Kituba, Swahili · record count not given</p><p class="r-note">Case D (paper). 405 YouTube IDs referenced; 402 no longer accessible in a Feb 2026 audit. Reproducible portion ~14.4 hours versus hundreds originally claimed.</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Non-redistributable (link-only)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="europarl" data-tier="t1" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="europarl" data-hay="europarl no claim / public-interest reuse parallel (eu proceedings) 21 eu parallel commonly treated as public-domain-equivalent. not african-language, included for methodology comparison.  public"><div><h3 class="r-name"><a href="https://www.statmt.org/europarl/" target="_blank" rel="noopener">Europarl</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">21 EU · record count not given</p><p class="r-note">Commonly treated as public-domain-equivalent. Not African-language, included for methodology comparison.</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">No claim / public-interest reuse<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="feriji-27group" data-tier="t4a" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="feriji (27group)" data-hay="feriji (27group) cc-by-nc 4.0 zarma parallel zarma (dje) parallel a principal zarma resource. nc clause blocks combination with wikipedia (t3) in any published dataset.  non-commercial"><div><h3 class="r-name">Feriji (27Group)</h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Zarma (dje) · record count not given</p><p class="r-note">A principal Zarma resource. NC clause blocks combination with Wikipedia (T3) in any published dataset.</p></div><div class="r-side"><span class="tier-chip t4a" title="Non-commercial">T4a</span> <span class="r-lic">Non-commercial</span><div class="r-lic">CC-BY-NC 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="isizulu-isixhosa-news-scrapes-ad-hoc" data-tier="t5" data-basis="audited" data-mod="text" data-langs="" data-records="0" data-name="isizulu / isixhosa news scrapes (ad-hoc)" data-hay="isizulu / isixhosa news scrapes (ad-hoc) publisher tos (generally restrictive) web scrapes zulu, xhosa text a recurring pattern: news scrapes treated as &quot;fair use&quot; for research, but redistribution terms are rarely actually compatible.  prohibited"><div><h3 class="r-name">IsiZulu / IsiXhosa news scrapes (ad-hoc)</h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Zulu, Xhosa · record count not given</p><p class="r-note">A recurring pattern: news scrapes treated as &quot;fair use&quot; for research, but redistribution terms are rarely actually compatible.</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Publisher ToS (generally restrictive)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="jw300" data-tier="t5" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="jw300" data-hay="jw300 formerly released as &quot;open&quot; parallel (religious) 300+ incl. many af parallel case a (paper). opus removed the corpus following a cipit nairobi audit confirming the violation. downstream models may still carry contaminated provenance. in breach of source terms of service prohibited"><div><h3 class="r-name">JW300</h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">300+ incl. many AF · record count not given</p><p class="r-warn">⚠ In breach of source Terms of Service</p><p class="r-note">Case A (paper). OPUS removed the corpus following a CIPIT Nairobi audit confirming the violation. Downstream models may still carry contaminated provenance.</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Formerly released as &quot;open&quot;<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="kongo-wikipedia-kgwiki" data-tier="t3" data-basis="audited" data-mod="text" data-langs="" data-records="0" data-name="kongo wikipedia (kgwiki)" data-hay="kongo wikipedia (kgwiki) cc-by-sa 4.0 encyclopedic text actually kituba (ktu/mkw) text notable finding: content under the iso code kg is in fact written in kituba. 1,200+ articles frequently misattributed by researchers.  share-alike"><div><h3 class="r-name"><a href="https://kg.wikipedia.org" target="_blank" rel="noopener">Kongo Wikipedia (kgwiki)</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">Actually Kituba (ktu/mkw) · record count not given</p><p class="r-note">Notable finding: content under the ISO code kg is in fact written in Kituba. 1,200+ articles frequently misattributed by researchers.</p></div><div class="r-side"><span class="tier-chip t3" title="Share-alike">T3</span> <span class="r-lic">Share-alike</span><div class="r-lic">CC-BY-SA 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="lelapa-ai-inkuba-vulavula" data-tier="t2" data-basis="audited" data-mod="speech parallel" data-langs="" data-records="0" data-name="lelapa ai inkuba / vulavula" data-hay="lelapa ai inkuba / vulavula cc-by 4.0 (parts) / proprietary terms (parts) mt / speech zulu, xhosa, sotho, swahili, etc. speech parallel open partitions are cleanly licensed; proprietary partitions require permission. strong documentation overall.  permissive"><div><h3 class="r-name"><a href="https://lelapa.ai" target="_blank" rel="noopener">Lelapa AI Inkuba / Vulavula</a></h3><div class="tags"><span class="tag">speech</span><span class="tag">parallel</span></div><p class="r-langs">Zulu, Xhosa, Sotho, Swahili, etc. · record count not given</p><p class="r-note">Open partitions are cleanly licensed; proprietary partitions require permission. Strong documentation overall.</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">CC-BY 4.0 (parts) / Proprietary terms (parts)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="mafand-mt" data-tier="t4a" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="mafand-mt" data-hay="mafand-mt cc-by-nc 4.0 mt parallel 16 af langs parallel non-commercial restriction propagates to any dataset built from it. cannot be combined with cc-by-sa sources.  non-commercial"><div><h3 class="r-name"><a href="https://github.com/masakhane-io/lafand-mt" target="_blank" rel="noopener">MAFAND-MT</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">16 AF langs · record count not given</p><p class="r-note">Non-commercial restriction propagates to any dataset built from it. Cannot be combined with CC-BY-SA sources.</p></div><div class="r-side"><span class="tier-chip t4a" title="Non-commercial">T4a</span> <span class="r-lic">Non-commercial</span><div class="r-lic">CC-BY-NC 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="mc4-african-subsets" data-tier="t2" data-basis="audited" data-mod="text" data-langs="" data-records="0" data-name="mc4 (african subsets)" data-hay="mc4 (african subsets) odc-by 1.0 (corpus) web crawl 100+ af langs text open data license with attribution. source web pages retain their own rights; corpus redistribution is permitted.  permissive"><div><h3 class="r-name"><a href="https://www.tensorflow.org/datasets/catalog/c4" target="_blank" rel="noopener">mC4 (African subsets)</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">100+ AF langs · record count not given</p><p class="r-note">Open data license with attribution. Source web pages retain their own rights; corpus redistribution is permitted.</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">ODC-BY 1.0 (corpus)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="openai-whisper-training-data-african-languages" data-tier="t5" data-basis="audited" data-mod="speech" data-langs="" data-records="0" data-name="openai whisper training data (african languages)" data-hay="openai whisper training data (african languages) not released speech (unpublished) undisclosed speech underlying training data not available for audit. included for completeness of the provenance landscape; not a usable source.  prohibited"><div><h3 class="r-name">OpenAI Whisper training data (African languages)</h3><div class="tags"><span class="tag">speech</span></div><p class="r-langs">Undisclosed · record count not given</p><p class="r-note">Underlying training data not available for audit. Included for completeness of the provenance landscape; not a usable source.</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Not released<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="opus-gnome-kde-ubuntu" data-tier="t2" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="opus · gnome / kde / ubuntu" data-hay="opus · gnome / kde / ubuntu project-specific (often gpl / lgpl / cc-by) localization parallel 100+ parallel often aggregated as &quot;open&quot;; in practice each project&#x27;s terms must be honored. attribution and upstream notice required.  permissive"><div><h3 class="r-name"><a href="https://opus.nlpl.eu" target="_blank" rel="noopener">OPUS · GNOME / KDE / Ubuntu</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">100+ · record count not given</p><p class="r-note">Often aggregated as &quot;open&quot;; in practice each project&#x27;s terms must be honored. Attribution and upstream notice required.</p></div><div class="r-side"><span class="tier-chip t2" title="Permissive">T2</span> <span class="r-lic">Permissive</span><div class="r-lic">Project-specific (often GPL / LGPL / CC-BY)<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="opus-opensubtitles" data-tier="t5" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="opus · opensubtitles" data-hay="opus · opensubtitles subtitle-source terms parallel subtitles 60+ parallel subtitle sources typically prohibit redistribution. commonly used in nlp; rarely cited with its actual license status.  prohibited"><div><h3 class="r-name"><a href="https://opus.nlpl.eu" target="_blank" rel="noopener">OPUS · OpenSubtitles</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">60+ · record count not given</p><p class="r-note">Subtitle sources typically prohibit redistribution. Commonly used in NLP; rarely cited with its actual license status.</p></div><div class="r-side"><span class="tier-chip t5" title="Prohibited">T5</span> <span class="r-lic">Prohibited</span><div class="r-lic">Subtitle-source terms<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="oscar-shuffled" data-tier="t1" data-basis="audited" data-mod="text" data-langs="" data-records="0" data-name="oscar (shuffled)" data-hay="oscar (shuffled) cc0 on the cleaned corpus web crawl 150+ text corpus license is cc0; individual source documents may carry their own rights. downstream risk is upstream content, not the corpus itself.  public"><div><h3 class="r-name"><a href="https://oscar-project.org" target="_blank" rel="noopener">OSCAR (shuffled)</a></h3><div class="tags"><span class="tag">text</span></div><p class="r-langs">150+ · record count not given</p><p class="r-note">Corpus license is CC0; individual source documents may carry their own rights. Downstream risk is upstream content, not the corpus itself.</p></div><div class="r-side"><span class="tier-chip t1" title="Public">T1</span> <span class="r-lic">Public</span><div class="r-lic">CC0 on the cleaned corpus<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="quran-translations-non-tanzil-mirrors" data-tier="t4b" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="quran translations (non-tanzil mirrors)" data-hay="quran translations (non-tanzil mirrors) various; often nd by convention religious parallel 40+ parallel mirrors routinely carry implicit noderivs conventions even when cc labels suggest otherwise. verify against primary source.  no derivatives"><div><h3 class="r-name">Quran translations (non-Tanzil mirrors)</h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">40+ · record count not given</p><p class="r-note">Mirrors routinely carry implicit NoDerivs conventions even when CC labels suggest otherwise. Verify against primary source.</p></div><div class="r-side"><span class="tier-chip t4b" title="No derivatives">T4b</span> <span class="r-lic">No derivatives</span><div class="r-lic">Various; often ND by convention<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="tanzil" data-tier="t4b" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="tanzil" data-hay="tanzil declared: cc-by 3.0 quran translations 40+ (incl. af) parallel case c (paper). hidden noderivs clause on the tanzil license page, not represented in aggregator metadata. license page explicitly prohibits modification no derivatives"><div><h3 class="r-name"><a href="https://tanzil.net/trans/" target="_blank" rel="noopener">Tanzil</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">40+ (incl. AF) · record count not given</p><p class="r-warn">⚠ License page explicitly prohibits modification</p><p class="r-note">Case C (paper). Hidden NoDerivs clause on the Tanzil license page, not represented in aggregator metadata.</p></div><div class="r-side"><span class="tier-chip t4b" title="No derivatives">T4b</span> <span class="r-lic">No derivatives</span><div class="r-lic">Declared: CC-BY 3.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="ted-talks-wit3" data-tier="t4b" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="ted talks (wit3)" data-hay="ted talks (wit3) cc-by-nc-nd 4.0 parallel transcripts 100+ parallel noderivs clause makes wit3 unusable as a source for published annotation datasets or fine-tuning sets.  no derivatives"><div><h3 class="r-name"><a href="https://wit3.fbk.eu" target="_blank" rel="noopener">TED Talks (WIT3)</a></h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">100+ · record count not given</p><p class="r-note">NoDerivs clause makes WIT3 unusable as a source for published annotation datasets or fine-tuning sets.</p></div><div class="r-side"><span class="tier-chip t4b" title="No derivatives">T4b</span> <span class="r-lic">No derivatives</span><div class="r-lic">CC-BY-NC-ND 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+<li data-id="wolof-lafand-ugnet" data-tier="t4a" data-basis="audited" data-mod="parallel" data-langs="" data-records="0" data-name="wolof · lafand / ugnet" data-hay="wolof · lafand / ugnet cc-by-nc 4.0 mt parallel wolof (wol) parallel same nc propagation as mafand. practitioners often overlook the downstream effect on dataset licensing.  non-commercial"><div><h3 class="r-name">Wolof · Lafand / UGnet</h3><div class="tags"><span class="tag">parallel</span></div><p class="r-langs">Wolof (wol) · record count not given</p><p class="r-note">Same NC propagation as MAFAND. Practitioners often overlook the downstream effect on dataset licensing.</p></div><div class="r-side"><span class="tier-chip t4a" title="Non-commercial">T4a</span> <span class="r-lic">Non-commercial</span><div class="r-lic">CC-BY-NC 4.0<span class="basis">audited against the primary licence page (Open but Unvetted)</span></div></div></li>
+  </ul>
+  <p class="none" id="none" hidden>No dataset matches. Try fewer words, or clear a filter.</p>
 
-    <div class="summary" id="summary">
-      <div><div class="lbl"><i style="background:var(--t1)"></i>T1 Public</div><div class="num" data-k="t1">3</div><div class="sub">fully open</div></div>
-      <div><div class="lbl"><i style="background:var(--t2)"></i>T2 Permissive</div><div class="num" data-k="t2">4</div><div class="sub">attribution only</div></div>
-      <div><div class="lbl"><i style="background:var(--t3)"></i>T3 Share-alike</div><div class="num" data-k="t3">4</div><div class="sub">viral license</div></div>
-      <div><div class="lbl"><i style="background:var(--t4a)"></i>T4a NC</div><div class="num" data-k="t4a">4</div><div class="sub">non-commercial</div></div>
-      <div><div class="lbl"><i style="background:var(--t4b)"></i>T4b ND</div><div class="num" data-k="t4b">4</div><div class="sub">no derivs</div></div>
-      <div><div class="lbl"><i style="background:var(--t5)"></i>T5 Prohibited</div><div class="num" data-k="t5">5</div><div class="sub">unusable</div></div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta">
-    <div class="cta-grid">
-      <div>
-        <h2>A citable, <em>evolving</em> resource.</h2>
-        <p>The index is maintained alongside the <em>Open but Unvetted</em> paper. Each entry reflects a review against a primary license page. If you spot a misclassification, have a source the paper should include, or want to co-author on a follow-up, get in touch.</p>
-        <p>The full dataset is in preparation as a CSV with SPDX identifiers, a JSON-schema'd tier taxonomy, and a Markdown version of the due-diligence checklist.</p>
-      </div>
-      <div class="cta-actions">
-        <a class="btn primary" href="https://www.linkedin.com/in/ernst-van-gassen-9196a7b5/" target="_blank" rel="noopener">
-          <span>Contribute via LinkedIn</span>
-          <span>↗</span>
-        </a>
-        <a class="btn" href="research.html">
-          <span>Read the paper summary</span>
-          <span>→</span>
-        </a>
-        <a class="btn" href="index.html">
-          <span>Back to Arktos</span>
-          <span>←</span>
-        </a>
-      </div>
-    </div>
-  </section>
+  <p class="note">Language filters list only the languages recorded for a dataset; large collections show a sample plus the total number of languages, so a missing language does not prove absence. Licence tiers: T1 public domain or CC0, T2 attribution only, T3 share-alike, T4a non-commercial, T4b no derivatives, T5 prohibited, T? unverified. A tier from a declared licence is not a legal opinion and may not match what the primary source allows. Missing a dataset, or found an error? Write to <a href="contact.html">contact</a>. The earlier licence table of the paper is kept as the <a href="open-but-unvetted-appendix.html">appendix to Open but Unvetted</a>. Data: <a href="assets/corpora.json">corpora.json</a>.</p>
 </div>
 
 <footer>
@@ -552,93 +359,7 @@
     <div><a href="cv.html">CV</a> · <a href="corpora.html">Corpora</a> · <a href="https://www.linkedin.com/in/ernst-van-gassen-9196a7b5/" target="_blank" rel="noopener">LinkedIn</a></div>
   </div>
 </footer>
-
-<script>
-  // ---- DATA ----
-  // Each row: name, kind, langs, lic, tier, mislabel, notes, source (url or null)
-  const rows = [
-    { name:"Wikipedia (African language editions)", kind:"Encyclopedic text", langs:"80+ AF langs", lic:"CC-BY-SA 4.0", tier:"t3", notes:"Share-alike propagates through any derivative. Cannot be combined with NC sources in a single released dataset.", src:"https://dumps.wikimedia.org" },
-    { name:"FLORES-200", kind:"Parallel benchmark", langs:"200 (incl. 40+ AF)", lic:"CC-BY-SA 4.0", tier:"t3", notes:"Permissive for benchmarking; viral for derivatives. Widely treated as permissive in practice.", src:"https://github.com/facebookresearch/flores" },
-    { name:"Common Voice", kind:"Speech", langs:"100+ (incl. Kinyarwanda, Luganda, Hausa)", lic:"CC0", tier:"t1", notes:"Public-domain dedication with community consent. One of the cleanest sources for African-language ASR.", src:"https://commonvoice.mozilla.org" },
-    { name:"OSCAR (shuffled)", kind:"Web crawl", langs:"150+", lic:"CC0 on the cleaned corpus", tier:"t1", notes:"Corpus license is CC0; individual source documents may carry their own rights. Downstream risk is upstream content, not the corpus itself.", src:"https://oscar-project.org" },
-    { name:"mC4 (African subsets)", kind:"Web crawl", langs:"100+ AF langs", lic:"ODC-BY 1.0 (corpus)", tier:"t2", notes:"Open data license with attribution. Source web pages retain their own rights; corpus redistribution is permitted.", src:"https://www.tensorflow.org/datasets/catalog/c4" },
-    { name:"MasakhaNER / MasakhaNER 2.0", kind:"NER annotations", langs:"20 AF langs", lic:"CC-BY 4.0", tier:"t2", notes:"Community-led, well-documented. A model for license clarity in African NLP.", src:"https://github.com/masakhane-io/masakhane-ner" },
-    { name:"MAFAND-MT", kind:"MT parallel", langs:"16 AF langs", lic:"CC-BY-NC 4.0", tier:"t4a", notes:"Non-commercial restriction propagates to any dataset built from it. Cannot be combined with CC-BY-SA sources.", src:"https://github.com/masakhane-io/lafand-mt" },
-    { name:"NLLB Seed / Mined", kind:"MT parallel", langs:"200+ (mined)", lic:"CC-BY-SA 4.0 (seed) / CC-BY-NC 4.0 (mined)", tier:"t3", notes:"Seed and mined partitions have different licenses; they cannot be combined without care. The mined partition is T4a.", src:"https://github.com/facebookresearch/fairseq/tree/nllb" },
-    { name:"JW300", kind:"Parallel (religious)", langs:"300+ incl. many AF", lic:"Formerly released as \"open\"", mislabel:"In breach of source Terms of Service", tier:"t5", notes:"Case A (paper). OPUS removed the corpus following a CIPIT Nairobi audit confirming the violation. Downstream models may still carry contaminated provenance.", src:null },
-    { name:"WAXAL", kind:"Speech", langs:"Lingala, Hausa, Igbo, Yoruba, Makerere-sourced, +others", lic:"Declared: CC-BY 4.0", mislabel:"Contradicts per-provider terms", tier:"t4b", notes:"Case B (paper). Per-provider terms include share-alike and non-commercial clauses not reflected in the uniform CC-BY label.", src:null },
-    { name:"Tanzil", kind:"Quran translations", langs:"40+ (incl. AF)", lic:"Declared: CC-BY 3.0", mislabel:"License page explicitly prohibits modification", tier:"t4b", notes:"Case C (paper). Hidden NoDerivs clause on the Tanzil license page, not represented in aggregator metadata.", src:"https://tanzil.net/trans/" },
-    { name:"Congolese Radio Corpus", kind:"Speech (YouTube-referenced)", langs:"Lingala, Kituba, Swahili", lic:"Non-redistributable (link-only)", tier:"t5", notes:"Case D (paper). 405 YouTube IDs referenced; 402 no longer accessible in a Feb 2026 audit. Reproducible portion ~14.4 hours versus hundreds originally claimed.", src:null },
-    { name:"Feriji (27Group)", kind:"Zarma parallel", langs:"Zarma (dje)", lic:"CC-BY-NC 4.0", tier:"t4a", notes:"A principal Zarma resource. NC clause blocks combination with Wikipedia (T3) in any published dataset.", src:null },
-    { name:"OPUS · OpenSubtitles", kind:"Parallel subtitles", langs:"60+", lic:"Subtitle-source terms", tier:"t5", notes:"Subtitle sources typically prohibit redistribution. Commonly used in NLP; rarely cited with its actual license status.", src:"https://opus.nlpl.eu" },
-    { name:"OPUS · GNOME / KDE / Ubuntu", kind:"Localization parallel", langs:"100+", lic:"Project-specific (often GPL / LGPL / CC-BY)", tier:"t2", notes:"Often aggregated as \"open\"; in practice each project's terms must be honored. Attribution and upstream notice required.", src:"https://opus.nlpl.eu" },
-    { name:"TED Talks (WIT3)", kind:"Parallel transcripts", langs:"100+", lic:"CC-BY-NC-ND 4.0", tier:"t4b", notes:"NoDerivs clause makes WIT3 unusable as a source for published annotation datasets or fine-tuning sets.", src:"https://wit3.fbk.eu" },
-    { name:"Europarl", kind:"Parallel (EU proceedings)", langs:"21 EU", lic:"No claim / public-interest reuse", tier:"t1", notes:"Commonly treated as public-domain-equivalent. Not African-language, included for methodology comparison.", src:"https://www.statmt.org/europarl/" },
-    { name:"Wolof · Lafand / UGnet", kind:"MT parallel", langs:"Wolof (wol)", lic:"CC-BY-NC 4.0", tier:"t4a", notes:"Same NC propagation as MAFAND. Practitioners often overlook the downstream effect on dataset licensing.", src:null },
-    { name:"ALFFA (African LLW)", kind:"Speech", langs:"Swahili, Amharic, Wolof, Hausa", lic:"Mixed per-language", tier:"t4a", notes:"Per-language terms vary; several partitions are NC. Aggregate use requires per-partition review.", src:null },
-    { name:"Lelapa AI Inkuba / Vulavula", kind:"MT / speech", langs:"Zulu, Xhosa, Sotho, Swahili, etc.", lic:"CC-BY 4.0 (parts) / Proprietary terms (parts)", tier:"t2", notes:"Open partitions are cleanly licensed; proprietary partitions require permission. Strong documentation overall.", src:"https://lelapa.ai" },
-    { name:"Kongo Wikipedia (kgwiki)", kind:"Encyclopedic text", langs:"Actually Kituba (ktu/mkw)", lic:"CC-BY-SA 4.0", tier:"t3", notes:"Notable finding: content under the ISO code kg is in fact written in Kituba. 1,200+ articles frequently misattributed by researchers.", src:"https://kg.wikipedia.org" },
-    { name:"OpenAI Whisper training data (African languages)", kind:"Speech (unpublished)", langs:"Undisclosed", lic:"Not released", tier:"t5", notes:"Underlying training data not available for audit. Included for completeness of the provenance landscape; not a usable source.", src:null },
-    { name:"Quran translations (non-Tanzil mirrors)", kind:"Religious parallel", langs:"40+", lic:"Various; often ND by convention", tier:"t4b", notes:"Mirrors routinely carry implicit NoDerivs conventions even when CC labels suggest otherwise. Verify against primary source.", src:null },
-    { name:"IsiZulu / IsiXhosa news scrapes (ad-hoc)", kind:"Web scrapes", langs:"Zulu, Xhosa", lic:"Publisher ToS (generally restrictive)", tier:"t5", notes:"A recurring pattern: news scrapes treated as \"fair use\" for research, but redistribution terms are rarely actually compatible.", src:null }
-  ];
-
-  // ---- RENDER ----
-  const tbody = document.querySelector('#tbl tbody');
-  const tierLabel = {t1:'T1', t2:'T2', t3:'T3', t4a:'T4a', t4b:'T4b', t5:'T5'};
-  function renderRow(r){
-    const tr = document.createElement('tr');
-    tr.setAttribute('data-tier', r.tier);
-    tr.setAttribute('data-searchable', [r.name, r.kind, r.langs, r.lic, r.notes, r.mislabel||''].join(' ').toLowerCase());
-    tr.innerHTML = `
-      <td class="name">${r.name}<span class="kind">${r.kind}</span></td>
-      <td class="langs hide-sm">${r.langs}</td>
-      <td class="lic">${r.lic}${r.mislabel ? `<span class="mis">⚠ ${r.mislabel}</span>` : ''}</td>
-      <td class="tier"><span class="tier-chip ${r.tier}">${tierLabel[r.tier]}</span></td>
-      <td class="notes hide-sm">${r.notes}</td>
-      <td class="link">${r.src ? `<a href="${r.src}" target="_blank" rel="noopener">visit ↗</a>` : '—'}</td>
-    `;
-    tbody.appendChild(tr);
-  }
-  if(!tbody.children.length) rows.forEach(renderRow);
-
-  // summary counts
-  const counts = rows.reduce((a,r)=>{ a[r.tier]=(a[r.tier]||0)+1; return a; }, {});
-  document.querySelectorAll('#summary [data-k]').forEach(n => {
-    const k = n.getAttribute('data-k');
-    n.textContent = counts[k] || 0;
-  });
-  document.getElementById('count').textContent = rows.length + ' entries';
-
-  // ---- FILTER + SEARCH ----
-  let activeFilter = 'all';
-  let q = '';
-  function apply(){
-    let shown = 0;
-    tbody.querySelectorAll('tr').forEach(tr => {
-      const tier = tr.getAttribute('data-tier');
-      const hay = tr.getAttribute('data-searchable');
-      const tierOk = activeFilter === 'all' || activeFilter === tier;
-      const qOk = !q || hay.indexOf(q) !== -1;
-      const show = tierOk && qOk;
-      tr.classList.toggle('hidden', !show);
-      if(show) shown++;
-    });
-    document.getElementById('count').textContent = shown + ' / ' + rows.length + ' entries';
-  }
-
-  document.querySelectorAll('#filters button').forEach(b => {
-    b.addEventListener('click', () => {
-      activeFilter = b.getAttribute('data-filter');
-      document.querySelectorAll('#filters button').forEach(x => x.classList.toggle('on', x === b));
-      apply();
-    });
-  });
-  document.getElementById('q').addEventListener('input', (e) => {
-    q = e.target.value.trim().toLowerCase();
-    apply();
-  });
-</script>
+<script src="assets/corpora.js" defer></script>
 <script src="assets/i18n.js"></script>
 </body>
 </html>
